@@ -1,0 +1,3480 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-11T14:58:42.689Z",
+  "projects": [
+    {
+      "id": "apfs",
+      "name": "АПФС",
+      "cover": "Photos/АПФС/АПФС - обложка проекта.jpg",
+      "albums": [
+        {
+          "id": "2021-2021-dvizhenie",
+          "title": "Движение",
+          "year": 2021,
+          "cover": "Photos/АПФС/2021 - Движение/cover.jpg",
+          "tracks": [
+            {
+              "id": "apfs-2021-2021-dvizhenie-1",
+              "title": "Танцы на Vy большого пса",
+              "no": 1,
+              "file": "Music/АПФС/2021 - Движение/01. Танцы на Vy большого пса.mp3",
+              "lyrics": "MusicText/Танцы на Vy большого пса.txt",
+              "syncedLyrics": "lrc/Танцы на Vy большого пса.lrc",
+              "duration": 195.4,
+              "size": 8292575,
+              "hash": "e244d40612849fec57e0af8e6ab1500b2aa10206452fbd23c082be8749c1d102"
+            },
+            {
+              "id": "apfs-2021-2021-dvizhenie-2",
+              "title": "Упс",
+              "no": 2,
+              "file": "Music/АПФС/2021 - Движение/02. Упс.mp3",
+              "lyrics": "MusicText/Упс.txt",
+              "syncedLyrics": "lrc/Упс.lrc",
+              "duration": 167,
+              "size": 7152507,
+              "hash": "7a5f62b3fb03b8bda8a054d279df6c24d6798837807be3a59309ff0b342ae369"
+            },
+            {
+              "id": "apfs-2021-2021-dvizhenie-3",
+              "title": "Один среди дорог",
+              "no": 3,
+              "file": "Music/АПФС/2021 - Движение/03. Один среди дорог.mp3",
+              "lyrics": "MusicText/Один среди дорог.txt",
+              "syncedLyrics": "lrc/Один среди дорог.lrc",
+              "duration": 199.5,
+              "size": 8324287,
+              "hash": "b68c43bfd5c232fe37170f8111ed4e35c92b6014b32c9638a48299f4467f457b"
+            },
+            {
+              "id": "apfs-2021-2021-dvizhenie-4",
+              "title": "Картонка",
+              "no": 4,
+              "file": "Music/АПФС/2021 - Движение/04. Картонка.mp3",
+              "lyrics": "MusicText/Картонка.txt",
+              "syncedLyrics": "lrc/Картонка.lrc",
+              "duration": 211.4,
+              "size": 8801391,
+              "hash": "38fc5699e8f818f3534bfa5c45afa9b48111f1ae15d13eca5ba4462431a7e897"
+            },
+            {
+              "id": "apfs-2021-2021-dvizhenie-5",
+              "title": "21",
+              "no": 5,
+              "file": "Music/АПФС/2021 - Движение/05. 21.mp3",
+              "lyrics": "MusicText/21.txt",
+              "syncedLyrics": "lrc/21.lrc",
+              "duration": 174.1,
+              "size": 7436658,
+              "hash": "56be8e8faec90f17959a27457a94a9d516a620dc0d791fe5f9724ce77e28a274"
+            },
+            {
+              "id": "apfs-2021-2021-dvizhenie-6",
+              "title": "Я впадаю в кому 2",
+              "no": 6,
+              "file": "Music/АПФС/2021 - Движение/06. Я впадаю в кому 2.mp3",
+              "lyrics": "MusicText/Я впадаю в кому 2.txt",
+              "syncedLyrics": "lrc/Я впадаю в кому 2.lrc",
+              "duration": 206.8,
+              "size": 8700762,
+              "hash": "0e36804cc4874e61e8a15d282f3fc927840e5110d0435007ab4ed169fe5e4f79"
+            },
+            {
+              "id": "apfs-2021-2021-dvizhenie-7",
+              "title": "Зачем я сегодня проснулся",
+              "no": 7,
+              "file": "Music/АПФС/2021 - Движение/07. Зачем я сегодня проснулся.mp3",
+              "lyrics": "MusicText/Зачем я сегодня проснулся.txt",
+              "syncedLyrics": "lrc/Зачем я сегодня проснулся.lrc",
+              "duration": 146,
+              "size": 6184465,
+              "hash": "de5f0bff984ff69a08cae23d41d5a6177f265debf05ec7b7caa47413e00e4fb2"
+            },
+            {
+              "id": "apfs-2021-2021-dvizhenie-8",
+              "title": "Движение",
+              "no": 8,
+              "file": "Music/АПФС/2021 - Движение/08. Движение.mp3",
+              "lyrics": "MusicText/Движение.txt",
+              "syncedLyrics": "lrc/Движение.lrc",
+              "duration": 163.2,
+              "size": 6873711,
+              "hash": "cdfc4e3350b5e250ecf7ce35e69fac84d2d1d17bcec42a1ff79ac514ec23ff6a"
+            },
+            {
+              "id": "apfs-2021-2021-dvizhenie-9",
+              "title": "Убей меня",
+              "no": 9,
+              "file": "Music/АПФС/2021 - Движение/09. Убей меня.mp3",
+              "lyrics": "MusicText/Убей меня.txt",
+              "syncedLyrics": "lrc/Убей меня.lrc",
+              "duration": 220.8,
+              "size": 9307836,
+              "hash": "67b8fdb39580836e5fa42c5cd573a11fa28e432c014d97a42b0e8342b7e54ee7"
+            },
+            {
+              "id": "apfs-2021-2021-dvizhenie-10",
+              "title": "Ширево",
+              "no": 10,
+              "file": "Music/АПФС/2021 - Движение/10. Ширево.mp3",
+              "lyrics": "MusicText/Ширево.txt",
+              "syncedLyrics": "lrc/Ширево.lrc",
+              "duration": 116.2,
+              "size": 4992107,
+              "hash": "be1a1b071a293c6dd0b6c1516b207f48c105d3079f7aaa2843b226ab17112722"
+            },
+            {
+              "id": "apfs-2021-2021-dvizhenie-11",
+              "title": "Канет в низ",
+              "no": 11,
+              "file": "Music/АПФС/2021 - Движение/11. Канет в низ.mp3",
+              "lyrics": "MusicText/Канет в низ.txt",
+              "syncedLyrics": "lrc/Канет в низ.lrc",
+              "duration": 163.7,
+              "size": 6894837,
+              "hash": "fd480eb6be396493d9c11e5c264fbfdacf68521b5ef6246b16b8ffe76ef9a712"
+            },
+            {
+              "id": "apfs-2021-2021-dvizhenie-12",
+              "title": "Ку-ку",
+              "no": 12,
+              "file": "Music/АПФС/2021 - Движение/12. Ку-ку.mp3",
+              "lyrics": "MusicText/Ку-ку.txt",
+              "syncedLyrics": "lrc/Ку-ку.lrc",
+              "duration": 140.4,
+              "size": 6030474,
+              "hash": "da9d83c5817d0fe410af16d96ddd4421e75bd5c025c4b9476c2b7d3bb279314b"
+            },
+            {
+              "id": "apfs-2021-2021-dvizhenie-13",
+              "title": "Сперма",
+              "no": 13,
+              "file": "Music/АПФС/2021 - Движение/13. Сперма.mp3",
+              "lyrics": "MusicText/Сперма.txt",
+              "syncedLyrics": "lrc/Сперма.lrc",
+              "duration": 200.4,
+              "size": 8417047,
+              "hash": "96303eab3dd8cbbb9a2ba4c43aa322eef2e0576d5efe3f46cb5f99f30b1056ac"
+            },
+            {
+              "id": "apfs-2021-2021-dvizhenie-14",
+              "title": "Вечер выпускников вечерней школы",
+              "no": 14,
+              "file": "Music/АПФС/2021 - Движение/14. Вечер выпускников вечерней школы.mp3",
+              "lyrics": "MusicText/Вечер выпускников вечерней школы.txt",
+              "syncedLyrics": "lrc/Вечер выпускников вечерней школы.lrc",
+              "duration": 171.7,
+              "size": 7314679,
+              "hash": "0a394a1dafd696d462daa096f6537ee56dc040922d21b31ab1d55b043ffb761d"
+            },
+            {
+              "id": "apfs-2021-2021-dvizhenie-15",
+              "title": "Спина старика",
+              "no": 15,
+              "file": "Music/АПФС/2021 - Движение/15. Спина старика.mp3",
+              "lyrics": "MusicText/Спина старика.txt",
+              "syncedLyrics": "lrc/Спина старика.lrc",
+              "duration": 222.6,
+              "size": 9248761,
+              "hash": "05c0d9a06e7c2644813377d2f2c349ba8ea2e642b4a3be582af7c2cecbbd817f"
+            },
+            {
+              "id": "apfs-2021-2021-dvizhenie-16",
+              "title": "Я твоя сука",
+              "no": 16,
+              "file": "Music/АПФС/2021 - Движение/16. Я твоя сука.mp3",
+              "lyrics": "MusicText/Я твоя сука.txt",
+              "syncedLyrics": "lrc/Я твоя сука.lrc",
+              "duration": 170.7,
+              "size": 7173237,
+              "hash": "30096fb087af640b20fe67bf441b39942b44cc1f46d2247ff2a7d871106969d1"
+            },
+            {
+              "id": "apfs-2021-2021-dvizhenie-17",
+              "title": "Чё",
+              "no": 17,
+              "file": "Music/АПФС/2021 - Движение/17. Чё.mp3",
+              "lyrics": "MusicText/Чё.txt",
+              "syncedLyrics": "lrc/Чё.lrc",
+              "duration": 133,
+              "size": 5744816,
+              "hash": "d7fceda4ce4e33cf1de510e25f5fcd499037c37c8b64928991998f4c695b57a0"
+            },
+            {
+              "id": "apfs-2021-2021-dvizhenie-18",
+              "title": "Помню как вчера",
+              "no": 18,
+              "file": "Music/АПФС/2021 - Движение/18. Помню как вчера.mp3",
+              "lyrics": "MusicText/Помню как вчера.txt",
+              "syncedLyrics": "lrc/Помню как вчера.lrc",
+              "duration": 186.6,
+              "size": 7824128,
+              "hash": "1f2f1490eea2f454d0b323168502ce25749845ef0e6d56cb13211538d02b6d8c"
+            },
+            {
+              "id": "apfs-2021-2021-dvizhenie-19",
+              "title": "Зажечь кровать",
+              "no": 19,
+              "file": "Music/АПФС/2021 - Движение/19. Зажечь кровать.mp3",
+              "lyrics": "MusicText/Зажечь кровать.txt",
+              "syncedLyrics": "lrc/Зажечь кровать.lrc",
+              "duration": 249.3,
+              "size": 10317243,
+              "hash": "f091509e09160280756d44e30f8021b00e6f44f6e1d5bd38fb17a1d5759cdb97"
+            }
+          ]
+        },
+        {
+          "id": "2021-2021-krugosvetka-v-ramkah-cherepnoy-korobki",
+          "title": "Кругосветка в рамках черепной коробки",
+          "year": 2021,
+          "cover": "Photos/АПФС/2021 - Кругосветка в рамках черепной коробки/cover.jpg",
+          "tracks": [
+            {
+              "id": "apfs-2021-2021-krugosvetka-v-ramkah-cherepnoy-korobki-1",
+              "title": "Intro",
+              "no": 1,
+              "file": "Music/АПФС/2021 - Кругосветка в рамках черепной коробки/01. Intro.mp3",
+              "lyrics": "MusicText/Intro.txt",
+              "syncedLyrics": "lrc/Intro.lrc",
+              "duration": 99.6,
+              "size": 4564209,
+              "hash": "7b687ef28af9d243a039922cff2b55bb69ceecd12eb5b1beead8d3194b76cbe6"
+            },
+            {
+              "id": "apfs-2021-2021-krugosvetka-v-ramkah-cherepnoy-korobki-2",
+              "title": "Кругосветка в рамках черепной коробки",
+              "no": 2,
+              "file": "Music/АПФС/2021 - Кругосветка в рамках черепной коробки/02. Кругосветка в рамках черепной коробки.mp3",
+              "lyrics": "MusicText/Кругосветка в рамках черепной коробки.txt",
+              "syncedLyrics": "lrc/Кругосветка в рамках черепной коробки.lrc",
+              "duration": 137.6,
+              "size": 6105957,
+              "hash": "0a18643c33d751548328c590881b7585ed37bb5f4f27814a83d661ffd3802025"
+            },
+            {
+              "id": "apfs-2021-2021-krugosvetka-v-ramkah-cherepnoy-korobki-3",
+              "title": "Выпить или выпилиться-",
+              "no": 3,
+              "file": "Music/АПФС/2021 - Кругосветка в рамках черепной коробки/03. Выпить или выпилиться-.mp3",
+              "lyrics": "MusicText/Выпить или выпилиться-.txt",
+              "syncedLyrics": "lrc/Выпить или выпилиться-.lrc",
+              "duration": 114.3,
+              "size": 5168290,
+              "hash": "56b0b590b5419a44e93a7a36f12ae892ebce85b334472cc88c620c6cd2dce846"
+            },
+            {
+              "id": "apfs-2021-2021-krugosvetka-v-ramkah-cherepnoy-korobki-4",
+              "title": "Выплакайся",
+              "no": 4,
+              "file": "Music/АПФС/2021 - Кругосветка в рамках черепной коробки/04. Выплакайся.mp3",
+              "lyrics": "MusicText/Выплакайся.txt",
+              "syncedLyrics": "lrc/Выплакайся.lrc",
+              "duration": 155.1,
+              "size": 6788536,
+              "hash": "601d44b9432ce6ba7627febd89a87607ed0520de8cded6137820b88ba4aac8ef"
+            },
+            {
+              "id": "apfs-2021-2021-krugosvetka-v-ramkah-cherepnoy-korobki-5",
+              "title": "Спокойной ночи, Максим",
+              "no": 5,
+              "file": "Music/АПФС/2021 - Кругосветка в рамках черепной коробки/05. Спокойной ночи, Максим.mp3",
+              "lyrics": "MusicText/Спокойной ночи, Максим.txt",
+              "syncedLyrics": "lrc/Спокойной ночи, Максим.lrc",
+              "duration": 153.2,
+              "size": 6730573,
+              "hash": "5e56da7bccf902c06ec9ea0eba5cc7774b9d2bb05615b52c60cd3854a16a1080"
+            }
+          ]
+        },
+        {
+          "id": "2021-2021-laytovo",
+          "title": "Лайтово",
+          "year": 2021,
+          "cover": "Photos/АПФС/2021 - Лайтово/cover.jpg",
+          "tracks": [
+            {
+              "id": "apfs-2021-2021-laytovo-1",
+              "title": "Там, где нас нет",
+              "no": 1,
+              "file": "Music/АПФС/2021 - Лайтово/01. Там, где нас нет.mp3",
+              "lyrics": "MusicText/Там, где нас нет.txt",
+              "syncedLyrics": "lrc/Там, где нас нет.lrc",
+              "duration": 158.9,
+              "size": 6848329,
+              "hash": "084fd9e95e525ea2907b9fcb492c63486b84cd75829229113dd53176a535271b"
+            },
+            {
+              "id": "apfs-2021-2021-laytovo-2",
+              "title": "Мы затаимся в фильтрах выкуренных сигарет",
+              "no": 2,
+              "file": "Music/АПФС/2021 - Лайтово/02. Мы затаимся в фильтрах выкуренных сигарет.mp3",
+              "lyrics": "MusicText/Мы затаимся в фильтрах выкуренных сигарет.txt",
+              "syncedLyrics": "lrc/Мы затаимся в фильтрах выкуренных сигарет.lrc",
+              "duration": 141.5,
+              "size": 6162136,
+              "hash": "ad9f341c01eeb0e219b63542e535666e92712633fef7ee7359226e76ecfbb0dd"
+            },
+            {
+              "id": "apfs-2021-2021-laytovo-3",
+              "title": "Утиль",
+              "no": 3,
+              "file": "Music/АПФС/2021 - Лайтово/03. Утиль.mp3",
+              "lyrics": "MusicText/Утиль.txt",
+              "syncedLyrics": "lrc/Утиль.lrc",
+              "duration": 156,
+              "size": 6447626,
+              "hash": "06915e39ddc69f61dfa4215c89a676508a2867c8481b47b0ef6e0fe28803d395"
+            },
+            {
+              "id": "apfs-2021-2021-laytovo-4",
+              "title": "Лайтово",
+              "no": 4,
+              "file": "Music/АПФС/2021 - Лайтово/04. Лайтово.mp3",
+              "lyrics": "MusicText/Лайтово.txt",
+              "syncedLyrics": "lrc/Лайтово.lrc",
+              "duration": 109.1,
+              "size": 4566922,
+              "hash": "acf05a2aefb422eaa3ca164e8d0e90ff5dd8e84f3d8d8359b0089e7ffcfb0f22"
+            }
+          ]
+        },
+        {
+          "id": "2021-2021-ne-zabiray-menya-domoy",
+          "title": "Не забирай меня домой",
+          "year": 2021,
+          "cover": "Photos/АПФС/2021 - Не забирай меня домой/cover.jpg",
+          "tracks": [
+            {
+              "id": "apfs-2021-2021-ne-zabiray-menya-domoy-1",
+              "title": "Привет, малышка",
+              "no": 1,
+              "file": "Music/АПФС/2021 - Не забирай меня домой/01. Привет, малышка.mp3",
+              "lyrics": "MusicText/Привет, малышка.txt",
+              "syncedLyrics": "lrc/Привет, малышка.lrc",
+              "duration": 128.6,
+              "size": 5368060,
+              "hash": "fe048f3193dd11103076763b5e6bb6247bfbeafd2057a3bd0d065544295bd6ff"
+            },
+            {
+              "id": "apfs-2021-2021-ne-zabiray-menya-domoy-2",
+              "title": "Тот самый",
+              "no": 2,
+              "file": "Music/АПФС/2021 - Не забирай меня домой/02. Тот самый.mp3",
+              "lyrics": "MusicText/Тот самый.txt",
+              "syncedLyrics": "lrc/Тот самый.lrc",
+              "duration": 141.6,
+              "size": 6104316,
+              "hash": "db5902527ca8222e2de315e201bfb0d1b0ca809c951c53e567e39f93a7c3043d"
+            },
+            {
+              "id": "apfs-2021-2021-ne-zabiray-menya-domoy-3",
+              "title": "Не забирай меня домой",
+              "no": 3,
+              "file": "Music/АПФС/2021 - Не забирай меня домой/03. Не забирай меня домой.mp3",
+              "lyrics": "MusicText/Не забирай меня домой.txt",
+              "syncedLyrics": "lrc/Не забирай меня домой.lrc",
+              "duration": 175.8,
+              "size": 7452756,
+              "hash": "a523a4f9432f7731b3aa6df142f2278b0f2d3e5c6ee53172db4ff849cc75b0f5"
+            },
+            {
+              "id": "apfs-2021-2021-ne-zabiray-menya-domoy-4",
+              "title": "После смерти",
+              "no": 4,
+              "file": "Music/АПФС/2021 - Не забирай меня домой/04. После смерти.mp3",
+              "lyrics": "MusicText/После смерти.txt",
+              "syncedLyrics": "lrc/После смерти.lrc",
+              "duration": 84.6,
+              "size": 3968783,
+              "hash": "9739c2e35e52d3e7ef1842e149be7777a1f4097c6964b62dfbbcc91ce539f57c"
+            },
+            {
+              "id": "apfs-2021-2021-ne-zabiray-menya-domoy-5",
+              "title": "Въеби мне в четверг",
+              "no": 5,
+              "file": "Music/АПФС/2021 - Не забирай меня домой/05. Въеби мне в четверг.mp3",
+              "lyrics": "MusicText/Въеби мне в четверг.txt",
+              "syncedLyrics": "lrc/Въеби мне в четверг.lrc",
+              "duration": 115,
+              "size": 4845031,
+              "hash": "56bf41bc854a66dc4567c6503130964e72011d920e13db9e6ecaa6cfa40c5e68"
+            },
+            {
+              "id": "apfs-2021-2021-ne-zabiray-menya-domoy-6",
+              "title": "Закончим",
+              "no": 6,
+              "file": "Music/АПФС/2021 - Не забирай меня домой/06. Закончим.mp3",
+              "lyrics": "MusicText/Закончим.txt",
+              "syncedLyrics": "lrc/Закончим.lrc",
+              "duration": 204.1,
+              "size": 8408529,
+              "hash": "172e1e258781e67159eae44498be57406d8133a8b5b0d80a3730657e9453a7af"
+            },
+            {
+              "id": "apfs-2021-2021-ne-zabiray-menya-domoy-7",
+              "title": "Кислота",
+              "no": 7,
+              "file": "Music/АПФС/2021 - Не забирай меня домой/07. Кислота.mp3",
+              "lyrics": "MusicText/Кислота.txt",
+              "syncedLyrics": "lrc/Кислота.lrc",
+              "duration": 84,
+              "size": 3688632,
+              "hash": "387d9e858d773416d22258f347a6894e38574c2c096a3c4cc4911356496c0eb4"
+            },
+            {
+              "id": "apfs-2021-2021-ne-zabiray-menya-domoy-8",
+              "title": "Benjamin Button",
+              "no": 8,
+              "file": "Music/АПФС/2021 - Не забирай меня домой/08. Benjamin Button.mp3",
+              "lyrics": "MusicText/Benjamin Button.txt",
+              "syncedLyrics": "lrc/Benjamin Button.lrc",
+              "duration": 135.9,
+              "size": 5837394,
+              "hash": "ab34574583204b218b73fc8f16217dbb02b79bf53deb010c6ba25e10fec5480a"
+            },
+            {
+              "id": "apfs-2021-2021-ne-zabiray-menya-domoy-9",
+              "title": "Котик, зайчик",
+              "no": 9,
+              "file": "Music/АПФС/2021 - Не забирай меня домой/09. Котик, зайчик.mp3",
+              "lyrics": "MusicText/Котик, зайчик.txt",
+              "syncedLyrics": "lrc/Котик, зайчик.lrc",
+              "duration": 145.9,
+              "size": 6081499,
+              "hash": "b95b39591b23cd088cf4d5f239a3ddaa84548553826d11ce4ab3af1bf706fb1c"
+            },
+            {
+              "id": "apfs-2021-2021-ne-zabiray-menya-domoy-10",
+              "title": "Не в адеквате",
+              "no": 10,
+              "file": "Music/АПФС/2021 - Не забирай меня домой/10. Не в адеквате.mp3",
+              "lyrics": "MusicText/Не в адеквате.txt",
+              "syncedLyrics": "lrc/Не в адеквате.lrc",
+              "duration": 122.6,
+              "size": 5057992,
+              "hash": "f6c12a81eb78a5285f47522cd1e7284b292ce1d5d869fb27658029b1044f20ac"
+            },
+            {
+              "id": "apfs-2021-2021-ne-zabiray-menya-domoy-11",
+              "title": "Что мне делать",
+              "no": 11,
+              "file": "Music/АПФС/2021 - Не забирай меня домой/11. Что мне делать.mp3",
+              "lyrics": "MusicText/Что мне делать.txt",
+              "syncedLyrics": "lrc/Что мне делать.lrc",
+              "duration": 119.1,
+              "size": 5067528,
+              "hash": "262587b5f848b08ae6aa08319137138e53349c8ce7d73097afefc85ddb14770b"
+            },
+            {
+              "id": "apfs-2021-2021-ne-zabiray-menya-domoy-12",
+              "title": "Щёлк щёлк щёлк",
+              "no": 12,
+              "file": "Music/АПФС/2021 - Не забирай меня домой/12. Щёлк щёлк щёлк.mp3",
+              "lyrics": "MusicText/Щёлк щёлк щёлк.txt",
+              "syncedLyrics": "lrc/Щёлк щёлк щёлк.lrc",
+              "duration": 227.4,
+              "size": 9677450,
+              "hash": "4eb98f3b0df676e79890790b3bc034e73d4ee59363cda462418a81d6d8fbbc89"
+            },
+            {
+              "id": "apfs-2021-2021-ne-zabiray-menya-domoy-13",
+              "title": "Нет! Нет! Нет! Нет! Нет! Нет! Нет! Нет!",
+              "no": 13,
+              "file": "Music/АПФС/2021 - Не забирай меня домой/13. Нет! Нет! Нет! Нет! Нет! Нет! Нет! Нет!.mp3",
+              "lyrics": "MusicText/Нет! Нет! Нет! Нет! Нет! Нет! Нет! Нет!.txt",
+              "syncedLyrics": "lrc/Нет! Нет! Нет! Нет! Нет! Нет! Нет! Нет!.lrc",
+              "duration": 120.1,
+              "size": 5047611,
+              "hash": "8ea5bc582fb14df2c08161b57531385835053c726066943be5cbd1ccc27bedc3"
+            },
+            {
+              "id": "apfs-2021-2021-ne-zabiray-menya-domoy-14",
+              "title": "STOP LIFE",
+              "no": 14,
+              "file": "Music/АПФС/2021 - Не забирай меня домой/14. STOP LIFE.mp3",
+              "lyrics": "MusicText/STOP LIFE.txt",
+              "syncedLyrics": "lrc/STOP LIFE.lrc",
+              "duration": 295.9,
+              "size": 12235806,
+              "hash": "babb2ff7b09372231cc54e07978ecb1111ea5b07f8c34db7c7962a865dc65158"
+            },
+            {
+              "id": "apfs-2021-2021-ne-zabiray-menya-domoy-15",
+              "title": "Нам пизда",
+              "no": 15,
+              "file": "Music/АПФС/2021 - Не забирай меня домой/15. Нам пизда.mp3",
+              "lyrics": "MusicText/Нам пизда.txt",
+              "syncedLyrics": "lrc/Нам пизда.lrc",
+              "duration": 124,
+              "size": 5400636,
+              "hash": "13b8475aa123877d97cf248c64105d7af76add0ee24f3d4ade212bdb6afe5a39"
+            },
+            {
+              "id": "apfs-2021-2021-ne-zabiray-menya-domoy-16",
+              "title": "Мне не нужна эта новая жизнь",
+              "no": 16,
+              "file": "Music/АПФС/2021 - Не забирай меня домой/16. Мне не нужна эта новая жизнь.mp3",
+              "lyrics": "MusicText/Мне не нужна эта новая жизнь.txt",
+              "syncedLyrics": "lrc/Мне не нужна эта новая жизнь.lrc",
+              "duration": 212.4,
+              "size": 9080368,
+              "hash": "34e4ed62ab0718a5a6f91dc7524aecdd40cb5a81ca8f712e612b18426d64acc1"
+            },
+            {
+              "id": "apfs-2021-2021-ne-zabiray-menya-domoy-17",
+              "title": "Господи, что со мной такое",
+              "no": 17,
+              "file": "Music/АПФС/2021 - Не забирай меня домой/17. Господи, что со мной такое.mp3",
+              "lyrics": "MusicText/Господи, что со мной такое.txt",
+              "syncedLyrics": "lrc/Господи, что со мной такое.lrc",
+              "duration": 164.4,
+              "size": 7016350,
+              "hash": "9a23fa4522f409bddf4fd303082c4039d139ee0e408132dcabc01392287bc24a"
+            },
+            {
+              "id": "apfs-2021-2021-ne-zabiray-menya-domoy-18",
+              "title": "Я летаю во вселенной",
+              "no": 18,
+              "file": "Music/АПФС/2021 - Не забирай меня домой/18. Я летаю во вселенной.mp3",
+              "lyrics": "MusicText/Я летаю во вселенной.txt",
+              "syncedLyrics": "lrc/Я летаю во вселенной.lrc",
+              "duration": 118.2,
+              "size": 5046826,
+              "hash": "3faba558a11609a5c591151eb1efd183005efeb9aecd10a8bc4f5cd0946dfd9f"
+            }
+          ]
+        },
+        {
+          "id": "2021-2021-opianarium",
+          "title": "Опианариум",
+          "year": 2021,
+          "cover": "Photos/АПФС/2021 - Опианариум/cover.jpg",
+          "tracks": [
+            {
+              "id": "apfs-2021-2021-opianarium-1",
+              "title": "Аф",
+              "no": 1,
+              "file": "Music/АПФС/2021 - Опианариум/01. Аф.mp3",
+              "lyrics": "MusicText/Аф.txt",
+              "syncedLyrics": "lrc/Аф.lrc",
+              "duration": 160.9,
+              "size": 6729047,
+              "hash": "d89353af8bd25d8b5ff461afe253cf7d2953a9bfebe401898bfabbe8c40ec1f1"
+            },
+            {
+              "id": "apfs-2021-2021-opianarium-2",
+              "title": "Девочка",
+              "no": 2,
+              "file": "Music/АПФС/2021 - Опианариум/02. Девочка.mp3",
+              "lyrics": "MusicText/Девочка.txt",
+              "syncedLyrics": "lrc/Девочка.lrc",
+              "duration": 188.4,
+              "size": 7827297,
+              "hash": "6e29b9d8d143af58200d830f0404d9a88284c6b2bdf66f250184868f8a5987e7"
+            },
+            {
+              "id": "apfs-2021-2021-opianarium-3",
+              "title": "Опианариум",
+              "no": 3,
+              "file": "Music/АПФС/2021 - Опианариум/03. Опианариум.mp3",
+              "lyrics": "MusicText/Опианариум.txt",
+              "syncedLyrics": "lrc/Опианариум.lrc",
+              "duration": 151.5,
+              "size": 6360500,
+              "hash": "6a1da1a19cea8b86312ebbc2bfb23fcc55a7d141ebc3e04c9268ce471a91975d"
+            },
+            {
+              "id": "apfs-2021-2021-opianarium-4",
+              "title": "Порно",
+              "no": 4,
+              "file": "Music/АПФС/2021 - Опианариум/04. Порно.mp3",
+              "lyrics": "MusicText/Порно.txt",
+              "syncedLyrics": "lrc/Порно.lrc",
+              "duration": 145.9,
+              "size": 5021989,
+              "hash": "446e33aa03e99294ea8d5b11761eab9a4cfaeadf80efca92fb516eb26daf01a9"
+            },
+            {
+              "id": "apfs-2021-2021-opianarium-5",
+              "title": "Слепые",
+              "no": 5,
+              "file": "Music/АПФС/2021 - Опианариум/05. Слепые.mp3",
+              "lyrics": "MusicText/Слепые.txt",
+              "syncedLyrics": "lrc/Слепые.lrc",
+              "duration": 117.3,
+              "size": 4984735,
+              "hash": "540186f249dd7300c9023915fad15c8a69188affb81e9d234a3b64c975662bb9"
+            },
+            {
+              "id": "apfs-2021-2021-opianarium-6",
+              "title": "Таблетки",
+              "no": 6,
+              "file": "Music/АПФС/2021 - Опианариум/06. Таблетки.mp3",
+              "lyrics": "MusicText/Таблетки.txt",
+              "syncedLyrics": "lrc/Таблетки.lrc",
+              "duration": 102.1,
+              "size": 4374179,
+              "hash": "54325ea01c81d60cf2042a1f907d7cddcc2b76e401936f4cbe66cd5c156c6141"
+            },
+            {
+              "id": "apfs-2021-2021-opianarium-7",
+              "title": "Сонный паралич",
+              "no": 7,
+              "file": "Music/АПФС/2021 - Опианариум/07. Сонный паралич.mp3",
+              "lyrics": "MusicText/Сонный паралич.txt",
+              "syncedLyrics": "lrc/Сонный паралич.lrc",
+              "duration": 123,
+              "size": 5212271,
+              "hash": "7d512659e9fcfe961356e4767ffe20c355cfdedae1fb4b05db4d1201cda0c4bc"
+            },
+            {
+              "id": "apfs-2021-2021-opianarium-8",
+              "title": "Опиаты",
+              "no": 8,
+              "file": "Music/АПФС/2021 - Опианариум/08. Опиаты.mp3",
+              "lyrics": "MusicText/Опиаты.txt",
+              "syncedLyrics": "lrc/Опиаты.lrc",
+              "duration": 192.1,
+              "size": 7976095,
+              "hash": "1c14f3f85657e1eb88a26307f58ee230f5bc6aa3d292aec3d598854357c349ca"
+            },
+            {
+              "id": "apfs-2021-2021-opianarium-9",
+              "title": "Мам, я умираю",
+              "no": 9,
+              "file": "Music/АПФС/2021 - Опианариум/09. Мам, я умираю.mp3",
+              "lyrics": "MusicText/Мам, я умираю.txt",
+              "syncedLyrics": "lrc/Мам, я умираю.lrc",
+              "duration": 149.3,
+              "size": 6294311,
+              "hash": "1e6286587907d1878580bcc074ebd7a1a4ff0018989ee79ad8f947835a66ad82"
+            },
+            {
+              "id": "apfs-2021-2021-opianarium-10",
+              "title": "lv",
+              "no": 10,
+              "file": "Music/АПФС/2021 - Опианариум/10. lv.mp3",
+              "lyrics": "MusicText/lv.txt",
+              "syncedLyrics": "lrc/lv.lrc",
+              "duration": 156.5,
+              "size": 6550487,
+              "hash": "8f7c38009cfea80f1bc8b97a867bd7ac58137236bbd5e5efa18096d182e48dc7"
+            },
+            {
+              "id": "apfs-2021-2021-opianarium-11",
+              "title": "Голая, красивая",
+              "no": 11,
+              "file": "Music/АПФС/2021 - Опианариум/11. Голая, красивая.mp3",
+              "lyrics": "MusicText/Голая, красивая.txt",
+              "syncedLyrics": "lrc/Голая, красивая.lrc",
+              "duration": 131.4,
+              "size": 4303172,
+              "hash": "fd46c9e4ad624c9ec838be7ca51d7503ea64e3e2029bc3b9808ee7674c95d3b8"
+            },
+            {
+              "id": "apfs-2021-2021-opianarium-12",
+              "title": "Оргазм",
+              "no": 12,
+              "file": "Music/АПФС/2021 - Опианариум/12. Оргазм.mp3",
+              "lyrics": "MusicText/Оргазм.txt",
+              "syncedLyrics": "lrc/Оргазм.lrc",
+              "duration": 210,
+              "size": 8679171,
+              "hash": "78b30b4df390f8a3f4f6dadb9339337c0c30c3197e2852be767b7d327ab22cea"
+            },
+            {
+              "id": "apfs-2021-2021-opianarium-13",
+              "title": "Давай поправимся",
+              "no": 13,
+              "file": "Music/АПФС/2021 - Опианариум/13. Давай поправимся.mp3",
+              "lyrics": "MusicText/Давай поправимся.txt",
+              "syncedLyrics": "lrc/Давай поправимся.lrc",
+              "duration": 110.3,
+              "size": 4702515,
+              "hash": "f77607b3b2a973cf77e3904ffecf6abe9cadc421006fd2b2f2369d15d8c41761"
+            },
+            {
+              "id": "apfs-2021-2021-opianarium-14",
+              "title": "Панацея",
+              "no": 14,
+              "file": "Music/АПФС/2021 - Опианариум/14. Панацея.mp3",
+              "lyrics": "MusicText/Панацея.txt",
+              "syncedLyrics": "lrc/Панацея.lrc",
+              "duration": 164.9,
+              "size": 6886497,
+              "hash": "61413c8ff906209cb4cc4869c9fb315fdcc7bfb4efb0cad5aa9ae6f63287dd3a"
+            },
+            {
+              "id": "apfs-2021-2021-opianarium-15",
+              "title": "Я некрасивый",
+              "no": 15,
+              "file": "Music/АПФС/2021 - Опианариум/15. Я некрасивый.mp3",
+              "lyrics": "MusicText/Я некрасивый.txt",
+              "syncedLyrics": "lrc/Я некрасивый.lrc",
+              "duration": 238,
+              "size": 9811627,
+              "hash": "de39f6ab9ce1ffbce6e26c793cae35adcb20363625d5ec2e52e58e29d48edc5f"
+            },
+            {
+              "id": "apfs-2021-2021-opianarium-16",
+              "title": "Ты",
+              "no": 16,
+              "file": "Music/АПФС/2021 - Опианариум/16. Ты.mp3",
+              "lyrics": "MusicText/Ты.txt",
+              "syncedLyrics": "lrc/Ты.lrc",
+              "duration": 126.3,
+              "size": 5344727,
+              "hash": "a17cf9332af4b7988f15baf0177aca8bf79585d56d4826d57076bb70890fc2d4"
+            },
+            {
+              "id": "apfs-2021-2021-opianarium-17",
+              "title": "Убегу",
+              "no": 17,
+              "file": "Music/АПФС/2021 - Опианариум/17. Убегу.mp3",
+              "lyrics": "MusicText/Убегу.txt",
+              "syncedLyrics": "lrc/Убегу.lrc",
+              "duration": 81.3,
+              "size": 3543773,
+              "hash": "4a1f82172d1b4c57fa303618c7426f9d21ac6356405ce32303b18c7ef6cb4738"
+            },
+            {
+              "id": "apfs-2021-2021-opianarium-18",
+              "title": "Хочешь, я стану проблемой твоей",
+              "no": 18,
+              "file": "Music/АПФС/2021 - Опианариум/18. Хочешь, я стану проблемой твоей.mp3",
+              "lyrics": "MusicText/Хочешь, я стану проблемой твоей.txt",
+              "syncedLyrics": "lrc/Хочешь, я стану проблемой твоей.lrc",
+              "duration": 265.9,
+              "size": 10929103,
+              "hash": "3cd3003be04d88a5a3372ffa70853c5e7801fb4b6c7514ba3be56001817a7c7b"
+            },
+            {
+              "id": "apfs-2021-2021-opianarium-19",
+              "title": "Я впадаю в кому",
+              "no": 19,
+              "file": "Music/АПФС/2021 - Опианариум/19. Я впадаю в кому.mp3",
+              "lyrics": "MusicText/Я впадаю в кому.txt",
+              "syncedLyrics": "lrc/Я впадаю в кому.lrc",
+              "duration": 123.3,
+              "size": 5224753,
+              "hash": "ec10abb3cb64fbc21fbe3881089767067cc1e305ce93dc402b5477e7d2326667"
+            },
+            {
+              "id": "apfs-2021-2021-opianarium-20",
+              "title": "Метадон",
+              "no": 20,
+              "file": "Music/АПФС/2021 - Опианариум/20. Метадон.mp3",
+              "lyrics": "MusicText/Метадон.txt",
+              "syncedLyrics": "lrc/Метадон.lrc",
+              "duration": 167.2,
+              "size": 6979617,
+              "hash": "b445d5093a1387e51eee2efb41af65a470fd951bf3c6a8abf9b6048f2b5d5937"
+            },
+            {
+              "id": "apfs-2021-2021-opianarium-21",
+              "title": "Я хочу убить себя",
+              "no": 21,
+              "file": "Music/АПФС/2021 - Опианариум/21. Я хочу убить себя.mp3",
+              "lyrics": "MusicText/Я хочу убить себя.txt",
+              "syncedLyrics": "lrc/Я хочу убить себя.lrc",
+              "duration": 189.4,
+              "size": 7865717,
+              "hash": "8a3c35dfb8e6bfedd3a25ac871d7b2a219ab34e062af25979c7fc951b250991f"
+            },
+            {
+              "id": "apfs-2021-2021-opianarium-22",
+              "title": "Героиновый шейк",
+              "no": 22,
+              "file": "Music/АПФС/2021 - Опианариум/22. Героиновый шейк.mp3",
+              "lyrics": "MusicText/Героиновый шейк.txt",
+              "syncedLyrics": "lrc/Героиновый шейк.lrc",
+              "duration": 151.9,
+              "size": 6368113,
+              "hash": "f0bc4c4a0797818bb0884735e06e486080631c718b786f5a5863e945973f20e3"
+            },
+            {
+              "id": "apfs-2021-2021-opianarium-23",
+              "title": "Я заебал",
+              "no": 23,
+              "file": "Music/АПФС/2021 - Опианариум/23. Я заебал.mp3",
+              "lyrics": "MusicText/Я заебал.txt",
+              "syncedLyrics": "lrc/Я заебал.lrc",
+              "duration": 234.6,
+              "size": 9675299,
+              "hash": "f643d93ca76154c95d1a59d9e126bc307e32e0b27a1f427a47126de4eb5390ab"
+            },
+            {
+              "id": "apfs-2021-2021-opianarium-24",
+              "title": "Открой мне",
+              "no": 24,
+              "file": "Music/АПФС/2021 - Опианариум/24. Открой мне.mp3",
+              "lyrics": "MusicText/Открой мне.txt",
+              "syncedLyrics": "lrc/Открой мне.lrc",
+              "duration": 193,
+              "size": 8012583,
+              "hash": "fca7a7e3586d10a6861854611ae9458a01a1f1c20b93a6665b10722344c98c3e"
+            },
+            {
+              "id": "apfs-2021-2021-opianarium-25",
+              "title": "Сильнее соли",
+              "no": 25,
+              "file": "Music/АПФС/2021 - Опианариум/25. Сильнее соли.mp3",
+              "lyrics": "MusicText/Сильнее соли.txt",
+              "syncedLyrics": "lrc/Сильнее соли.lrc",
+              "duration": 120.6,
+              "size": 5114347,
+              "hash": "b51ec3d410c288f03acae1ec42b23dec3439999eed542998075774ef63f04710"
+            }
+          ]
+        },
+        {
+          "id": "2021-2021-sobachiy-vals",
+          "title": "Собачий вальс",
+          "year": 2021,
+          "cover": "Photos/АПФС/2021 - Собачий вальс/cover.jpg",
+          "tracks": [
+            {
+              "id": "apfs-2021-2021-sobachiy-vals-1",
+              "title": "Идите нахуй",
+              "no": 1,
+              "file": "Music/АПФС/2021 - Собачий вальс/01. Идите нахуй.mp3",
+              "lyrics": "MusicText/Идите нахуй.txt",
+              "syncedLyrics": "lrc/Идите нахуй.lrc",
+              "duration": 210.8,
+              "size": 9326411,
+              "hash": "a66d6432ab09e6a4eecc9062f7215282f4e9eaca836d3c246c488c6cba8fc163"
+            },
+            {
+              "id": "apfs-2021-2021-sobachiy-vals-2",
+              "title": "Покурил и упал в обморок",
+              "no": 2,
+              "file": "Music/АПФС/2021 - Собачий вальс/02. Покурил и упал в обморок.mp3",
+              "lyrics": "MusicText/Покурил и упал в обморок.txt",
+              "syncedLyrics": "lrc/Покурил и упал в обморок.lrc",
+              "duration": 162.7,
+              "size": 7282960,
+              "hash": "54dba27ec809284f99dbbe9ea66eb6e382bb0c3750d8de795faee58aa7cfac49"
+            },
+            {
+              "id": "apfs-2021-2021-sobachiy-vals-3",
+              "title": "Просто погафкай",
+              "no": 3,
+              "file": "Music/АПФС/2021 - Собачий вальс/03. Просто погафкай.mp3",
+              "lyrics": "MusicText/Просто погафкай.txt",
+              "syncedLyrics": "lrc/Просто погафкай.lrc",
+              "duration": 249.5,
+              "size": 10201755,
+              "hash": "e682a56988c8fd98cba2507206efab2451a52e6c233e0791c5f9b9571ed32504"
+            },
+            {
+              "id": "apfs-2021-2021-sobachiy-vals-4",
+              "title": "Собачий вальс",
+              "no": 4,
+              "file": "Music/АПФС/2021 - Собачий вальс/04. Собачий вальс.mp3",
+              "lyrics": "MusicText/Собачий вальс.txt",
+              "syncedLyrics": "lrc/Собачий вальс.lrc",
+              "duration": 170.2,
+              "size": 7025831,
+              "hash": "ec279d3f5cd2391798d38a2c90590222874ca989be80618082bd9440061b8553"
+            },
+            {
+              "id": "apfs-2021-2021-sobachiy-vals-5",
+              "title": "Скорость",
+              "no": 5,
+              "file": "Music/АПФС/2021 - Собачий вальс/05. Скорость.mp3",
+              "lyrics": "MusicText/Скорость.txt",
+              "syncedLyrics": "lrc/Скорость.lrc",
+              "duration": 245.6,
+              "size": 10593684,
+              "hash": "0364bd79924026c75d3b1753f61fe0724d18a5ac8292a8e2cf601d40161713ae"
+            },
+            {
+              "id": "apfs-2021-2021-sobachiy-vals-6",
+              "title": "Диссоциальное расстройство",
+              "no": 6,
+              "file": "Music/АПФС/2021 - Собачий вальс/06. Диссоциальное расстройство.mp3",
+              "lyrics": "MusicText/Диссоциальное расстройство.txt",
+              "syncedLyrics": "lrc/Диссоциальное расстройство.lrc",
+              "duration": 237.2,
+              "size": 9710949,
+              "hash": "adb0b794ab414c6441874753f57a47d8109b3f0d7257b2ab3a23218f36f2984c"
+            },
+            {
+              "id": "apfs-2021-2021-sobachiy-vals-7",
+              "title": "Дискотека 90-х",
+              "no": 7,
+              "file": "Music/АПФС/2021 - Собачий вальс/07. Дискотека 90-х.mp3",
+              "lyrics": "MusicText/Дискотека 90-х.txt",
+              "syncedLyrics": "lrc/Дискотека 90-х.lrc",
+              "duration": 221.4,
+              "size": 9723655,
+              "hash": "93bd5fa8ed3ae09536cd9fc3029d3df50c13db3af54faa5aa1534a6722c1db97"
+            },
+            {
+              "id": "apfs-2021-2021-sobachiy-vals-8",
+              "title": "Раздевайся",
+              "no": 8,
+              "file": "Music/АПФС/2021 - Собачий вальс/08. Раздевайся.mp3",
+              "lyrics": "MusicText/Раздевайся.txt",
+              "syncedLyrics": "lrc/Раздевайся.lrc",
+              "duration": 255.7,
+              "size": 11104517,
+              "hash": "704d398ec5349689892e0fbe2e88bf4134740d64ca2c87d1c9bd7f38478f435a"
+            }
+          ]
+        },
+        {
+          "id": "2025-2025-porno",
+          "title": "Порно",
+          "year": 2025,
+          "cover": "Photos/АПФС/2025 - Порно/cover.jpg",
+          "tracks": [
+            {
+              "id": "apfs-2025-2025-porno-1",
+              "title": "Порно",
+              "no": 1,
+              "file": "Music/АПФС/2025 - Порно/01. Порно.mp3",
+              "lyrics": "MusicText/Порно.txt",
+              "syncedLyrics": "lrc/Порно.lrc",
+              "duration": 129.1,
+              "size": 5758611,
+              "hash": "aa1b0a101907df03694dbccd0d3a48bce498c69aa33f00149eb0520a8069ed5b"
+            }
+          ]
+        },
+        {
+          "id": "2026-2026-dissocialnoe-rasstroystvo",
+          "title": "Диссоциальное расстройство",
+          "year": 2026,
+          "cover": "Photos/АПФС/2026 - Диссоциальное расстройство/cover.jpg",
+          "tracks": [
+            {
+              "id": "apfs-2026-2026-dissocialnoe-rasstroystvo-1",
+              "title": "Диссоциальное расстройство",
+              "no": 1,
+              "file": "Music/АПФС/2026 - Диссоциальное расстройство/01. Диссоциальное расстройство.mp3",
+              "lyrics": "MusicText/Диссоциальное расстройство.txt",
+              "syncedLyrics": "lrc/Диссоциальное расстройство.lrc",
+              "duration": 118.2,
+              "size": 5593519,
+              "hash": "0f379f10c0243cbd1449e4515f3f73cdf70d2f1e508ea924c474fc99dccfc7ad"
+            }
+          ]
+        },
+        {
+          "id": "2026-2026-sobachiy-vals-feat-avtostopom-po-faze-sna",
+          "title": "собачий вальс (feat. Автостопом по фазе сна)",
+          "year": 2026,
+          "cover": "Photos/АПФС/2026 - собачий вальс (feat. Автостопом по фазе сна)/cover.jpg",
+          "tracks": [
+            {
+              "id": "apfs-2026-2026-sobachiy-vals-feat-avtostopom-po-faze-sna-1",
+              "title": "собачий вальс (feat. Автостопом по фазе сна)",
+              "no": 1,
+              "file": "Music/АПФС/2026 - собачий вальс (feat. Автостопом по фазе сна)/01. собачий вальс (feat. Автостопом по фазе сна).mp3",
+              "lyrics": "MusicText/собачий вальс (feat. Автостопом по фазе сна).txt",
+              "syncedLyrics": "lrc/собачий вальс (feat. Автостопом по фазе сна).lrc",
+              "duration": 156.5,
+              "size": 6550487,
+              "hash": "8f7c38009cfea80f1bc8b97a867bd7ac58137236bbd5e5efa18096d182e48dc7"
+            }
+          ]
+        }
+      ],
+      "singles": []
+    },
+    {
+      "id": "kishlak",
+      "name": "Кишлак",
+      "cover": "Photos/Кишлак/Кишлак - обложка проекта.jpg",
+      "albums": [
+        {
+          "id": "2020-2020-11-11",
+          "title": "11-11",
+          "year": 2020,
+          "cover": "Photos/Кишлак/2020 - 11-11/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2020-2020-11-11-1",
+              "title": "Лягушачий блюз",
+              "no": 1,
+              "file": "Music/Кишлак/2020 - 11-11/01. Лягушачий блюз.mp3",
+              "lyrics": "MusicText/Лягушачий блюз.txt",
+              "syncedLyrics": "lrc/Лягушачий блюз.lrc",
+              "duration": 118.9,
+              "size": 5366168,
+              "hash": "a6abb0adf25791405491274310d70bb0f5d0758168350c9bb2cfa7fe52abca19"
+            },
+            {
+              "id": "kishlak-2020-2020-11-11-2",
+              "title": "11-11",
+              "no": 2,
+              "file": "Music/Кишлак/2020 - 11-11/02. 11-11.mp3",
+              "lyrics": "MusicText/11-11.txt",
+              "syncedLyrics": "lrc/11-11.lrc",
+              "duration": 181.1,
+              "size": 7854426,
+              "hash": "6e1850dd97e7a1e0b8f2c79259ff409720c264d6df53389b093f26093a5d9deb"
+            },
+            {
+              "id": "kishlak-2020-2020-11-11-3",
+              "title": "Маленький бандит",
+              "no": 3,
+              "file": "Music/Кишлак/2020 - 11-11/03. Маленький бандит.mp3",
+              "lyrics": "MusicText/Маленький бандит.txt",
+              "syncedLyrics": "lrc/Маленький бандит.lrc",
+              "duration": 173.9,
+              "size": 7565540,
+              "hash": "32ae4de5d35c3260cec5fbc16f532974e7fe5ff61a9ece4ff7c0f0bd6e17f276"
+            },
+            {
+              "id": "kishlak-2020-2020-11-11-4",
+              "title": "Грязь",
+              "no": 4,
+              "file": "Music/Кишлак/2020 - 11-11/04. Грязь.mp3",
+              "lyrics": "MusicText/Грязь.txt",
+              "syncedLyrics": "lrc/Грязь.lrc",
+              "duration": 141.7,
+              "size": 6278114,
+              "hash": "63758f341bad309dae661182747ff64ba7293cfaa097bf2616e1d617fad3990f"
+            },
+            {
+              "id": "kishlak-2020-2020-11-11-5",
+              "title": "Кошка",
+              "no": 5,
+              "file": "Music/Кишлак/2020 - 11-11/05. Кошка.mp3",
+              "lyrics": "MusicText/Кошка.txt",
+              "syncedLyrics": "lrc/Кошка.lrc",
+              "duration": 264.6,
+              "size": 11194274,
+              "hash": "26a19feebb0f70fbda2a4fead74e904573f32182163c3f7e96c8cf66666526f2"
+            },
+            {
+              "id": "kishlak-2020-2020-11-11-6",
+              "title": "Н-я",
+              "no": 6,
+              "file": "Music/Кишлак/2020 - 11-11/06. Н-я.mp3",
+              "duration": 167.9,
+              "size": 7237685,
+              "hash": "486df1254c58b2aa150f716926b001b441e90749b87b77cd2557fb4e39eda8ad"
+            },
+            {
+              "id": "kishlak-2020-2020-11-11-7",
+              "title": "Эмо",
+              "no": 7,
+              "file": "Music/Кишлак/2020 - 11-11/07. Эмо.mp3",
+              "lyrics": "MusicText/Эмо.txt",
+              "syncedLyrics": "lrc/Эмо.lrc",
+              "duration": 199.4,
+              "size": 8584022,
+              "hash": "c8e82b3c51b34fc9c4e4de389019ee1d10ab6cecc9f577f46ce25fd1de403d97"
+            },
+            {
+              "id": "kishlak-2020-2020-11-11-8",
+              "title": "Тупые предки",
+              "no": 8,
+              "file": "Music/Кишлак/2020 - 11-11/08. Тупые предки.mp3",
+              "lyrics": "MusicText/Тупые предки.txt",
+              "syncedLyrics": "lrc/Тупые предки.lrc",
+              "duration": 232.6,
+              "size": 9911756,
+              "hash": "2b9441417283abacf9d67bde578a5dc928cbe3080297ff3ed0bb6f98e0f2c7e1"
+            },
+            {
+              "id": "kishlak-2020-2020-11-11-9",
+              "title": "Ложь, жизнь, я",
+              "no": 9,
+              "file": "Music/Кишлак/2020 - 11-11/09. Ложь, жизнь, я.mp3",
+              "lyrics": "MusicText/Ложь, жизнь, я.txt",
+              "syncedLyrics": "lrc/Ложь, жизнь, я.lrc",
+              "duration": 258.4,
+              "size": 10946648,
+              "hash": "34ebe62f5e9a63673d1ed0621fd7067d51bf4136a9b58d544f5b7107efcadfd4"
+            },
+            {
+              "id": "kishlak-2020-2020-11-11-10",
+              "title": "Космический мусор",
+              "no": 10,
+              "file": "Music/Кишлак/2020 - 11-11/10. Космический мусор.mp3",
+              "lyrics": "MusicText/Космический мусор.txt",
+              "syncedLyrics": "lrc/Космический мусор.lrc",
+              "duration": 171.3,
+              "size": 7459946,
+              "hash": "13c29eaecc85e8407bab097e391f0b31440544b1e1ab0822d11c5d811a829f50"
+            },
+            {
+              "id": "kishlak-2020-2020-11-11-11",
+              "title": "Я немного пьян",
+              "no": 11,
+              "file": "Music/Кишлак/2020 - 11-11/11. Я немного пьян.mp3",
+              "lyrics": "MusicText/Я немного пьян.txt",
+              "syncedLyrics": "lrc/Я немного пьян.lrc",
+              "duration": 175.1,
+              "size": 7613528,
+              "hash": "ac14efcdb7c3d4cc952fa9e570e420eeedd4f2eb7d1a9796c20698f43b8a61f8"
+            }
+          ]
+        },
+        {
+          "id": "2021-2021-vydumannyy-drug",
+          "title": "ВЫДУМАННЫЙ ДРУГ",
+          "year": 2021,
+          "cover": "Photos/Кишлак/2021 - ВЫДУМАННЫЙ ДРУГ/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2021-2021-vydumannyy-drug-1",
+              "title": "ВЫДУМАННЫЙ ДРУГ",
+              "no": 1,
+              "file": "Music/Кишлак/2021 - ВЫДУМАННЫЙ ДРУГ/01. ВЫДУМАННЫЙ ДРУГ.mp3",
+              "lyrics": "MusicText/ВЫДУМАННЫЙ ДРУГ.txt",
+              "syncedLyrics": "lrc/ВЫДУМАННЫЙ ДРУГ.lrc",
+              "duration": 124.7,
+              "size": 5368387,
+              "hash": "312541d9b870496b0f67a5ef9acc604387a9254783b14dccfae3e7f1ada27d08"
+            }
+          ]
+        },
+        {
+          "id": "2021-2021-luchshe",
+          "title": "Лучше",
+          "year": 2021,
+          "cover": "Photos/Кишлак/2021 - Лучше/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2021-2021-luchshe-1",
+              "title": "Лучше",
+              "no": 1,
+              "file": "Music/Кишлак/2021 - Лучше/01. Лучше.mp3",
+              "lyrics": "MusicText/Лучше.txt",
+              "syncedLyrics": "lrc/Лучше.lrc",
+              "duration": 140.2,
+              "size": 6087839,
+              "hash": "c7f81cdfd7ae8353a5a9a588160190cfe6245417eaafcd71c20fdf3841e20f06"
+            }
+          ]
+        },
+        {
+          "id": "2021-2021-marsiane",
+          "title": "Марсиане",
+          "year": 2021,
+          "cover": "Photos/Кишлак/2021 - Марсиане/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2021-2021-marsiane-1",
+              "title": "Марсиане",
+              "no": 1,
+              "file": "Music/Кишлак/2021 - Марсиане/01. Марсиане.mp3",
+              "lyrics": "MusicText/Марсиане.txt",
+              "syncedLyrics": "lrc/Марсиане.lrc",
+              "duration": 162.9,
+              "size": 6768432,
+              "hash": "488ba2597d75b3f6ca889525c4940f1c19428e24af9750fe945a402a583bbad6"
+            }
+          ]
+        },
+        {
+          "id": "2021-2021-sbornik-huyni-i-kartinki",
+          "title": "Сборник хуйни и картинки",
+          "year": 2021,
+          "cover": "Photos/Кишлак/2021 - Сборник хуйни и картинки/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2021-2021-sbornik-huyni-i-kartinki-1",
+              "title": "Возвращайся (Intro)",
+              "no": 1,
+              "file": "Music/Кишлак/2021 - Сборник хуйни и картинки/01. Возвращайся (Intro).mp3",
+              "lyrics": "MusicText/Возвращайся (Intro).txt",
+              "syncedLyrics": "lrc/Возвращайся (Intro).lrc",
+              "duration": 95.1,
+              "size": 4240947,
+              "hash": "96dadfe5c1649ad4ecf8e5d2dbb0b118f23a4dd35875bd4994630ca5f1cf0ba3"
+            },
+            {
+              "id": "kishlak-2021-2021-sbornik-huyni-i-kartinki-2",
+              "title": "Сборник хуйни и картинки",
+              "no": 2,
+              "file": "Music/Кишлак/2021 - Сборник хуйни и картинки/02. Сборник хуйни и картинки.mp3",
+              "lyrics": "MusicText/Сборник хуйни и картинки.txt",
+              "syncedLyrics": "lrc/Сборник хуйни и картинки.lrc",
+              "duration": 107,
+              "size": 4740240,
+              "hash": "0bca5fc52432c30fae80af0ca03c785afd3e962306311a8861b058ea43c8ea06"
+            },
+            {
+              "id": "kishlak-2021-2021-sbornik-huyni-i-kartinki-3",
+              "title": "А у нас на районе",
+              "no": 3,
+              "file": "Music/Кишлак/2021 - Сборник хуйни и картинки/03. А у нас на районе.mp3",
+              "lyrics": "MusicText/А у нас на районе.txt",
+              "syncedLyrics": "lrc/А у нас на районе.lrc",
+              "duration": 155.9,
+              "size": 6675551,
+              "hash": "8771d2a18947a921c21db808b132b87ffa4f7246a6489715d56ee3a0172baa45"
+            },
+            {
+              "id": "kishlak-2021-2021-sbornik-huyni-i-kartinki-4",
+              "title": "Накуримся, напьемся",
+              "no": 4,
+              "file": "Music/Кишлак/2021 - Сборник хуйни и картинки/04. Накуримся, напьемся.mp3",
+              "lyrics": "MusicText/Накуримся, напьемся.txt",
+              "syncedLyrics": "lrc/Накуримся, напьемся.lrc",
+              "duration": 145.1,
+              "size": 6263730,
+              "hash": "d3beb00955f067d57af4941785a4319731f101e68a668e00946948052270ab6f"
+            },
+            {
+              "id": "kishlak-2021-2021-sbornik-huyni-i-kartinki-5",
+              "title": "Пьяные города",
+              "no": 5,
+              "file": "Music/Кишлак/2021 - Сборник хуйни и картинки/05. Пьяные города.mp3",
+              "lyrics": "MusicText/Пьяные города.txt",
+              "syncedLyrics": "lrc/Пьяные города.lrc",
+              "duration": 126.5,
+              "size": 5520654,
+              "hash": "61267fca8e8c0878fdacaa8e5c9c059ffa44454ef6ffbec0ce0eb144f7820b9b"
+            },
+            {
+              "id": "kishlak-2021-2021-sbornik-huyni-i-kartinki-6",
+              "title": "Я диско шар",
+              "no": 6,
+              "file": "Music/Кишлак/2021 - Сборник хуйни и картинки/06. Я диско шар.mp3",
+              "lyrics": "MusicText/Я диско шар.txt",
+              "syncedLyrics": "lrc/Я диско шар.lrc",
+              "duration": 126,
+              "size": 5501442,
+              "hash": "e1954f9b94e1a0b6d70527c02a07e4a4397623b08b1819bf87ec9d73da720a3f"
+            },
+            {
+              "id": "kishlak-2021-2021-sbornik-huyni-i-kartinki-7",
+              "title": "Тупая фригидная сука",
+              "no": 7,
+              "file": "Music/Кишлак/2021 - Сборник хуйни и картинки/07. Тупая фригидная сука.mp3",
+              "lyrics": "MusicText/Тупая фригидная сука.txt",
+              "syncedLyrics": "lrc/Тупая фригидная сука.lrc",
+              "duration": 174.3,
+              "size": 7494716,
+              "hash": "96b110bda09a43414375c53a2b84b65ac128379e489a80de7953ce5810d3a113"
+            },
+            {
+              "id": "kishlak-2021-2021-sbornik-huyni-i-kartinki-8",
+              "title": "Я все придумал",
+              "no": 8,
+              "file": "Music/Кишлак/2021 - Сборник хуйни и картинки/08. Я все придумал.mp3",
+              "lyrics": "MusicText/Я все придумал.txt",
+              "syncedLyrics": "lrc/Я все придумал.lrc",
+              "duration": 134.3,
+              "size": 5896724,
+              "hash": "ea82f9f16c5c26fe05a7d6c6930d284ba01373e8a64a8bc9ea91e5b9137f01e1"
+            },
+            {
+              "id": "kishlak-2021-2021-sbornik-huyni-i-kartinki-9",
+              "title": "Нонсенс",
+              "no": 9,
+              "file": "Music/Кишлак/2021 - Сборник хуйни и картинки/09. Нонсенс.mp3",
+              "lyrics": "MusicText/Нонсенс.txt",
+              "syncedLyrics": "lrc/Нонсенс.lrc",
+              "duration": 130.2,
+              "size": 5643647,
+              "hash": "df638a0c2a0ede0a1615bd4289cd105cc842a186693ac73c2448e282aaeeb1b2"
+            },
+            {
+              "id": "kishlak-2021-2021-sbornik-huyni-i-kartinki-10",
+              "title": "Alfa-Pve",
+              "no": 10,
+              "file": "Music/Кишлак/2021 - Сборник хуйни и картинки/10. Alfa-Pve.mp3",
+              "lyrics": "MusicText/Alfa-Pve.txt",
+              "syncedLyrics": "lrc/Alfa-Pve.lrc",
+              "duration": 177.6,
+              "size": 7565413,
+              "hash": "276978e6dbe9a918f0b1c2ffa06e4de2c2df70e73487ed76312d4073356149c0"
+            },
+            {
+              "id": "kishlak-2021-2021-sbornik-huyni-i-kartinki-11",
+              "title": "Эй",
+              "no": 11,
+              "file": "Music/Кишлак/2021 - Сборник хуйни и картинки/11. Эй.mp3",
+              "lyrics": "MusicText/Эй.txt",
+              "syncedLyrics": "lrc/Эй.lrc",
+              "duration": 135.4,
+              "size": 5932232,
+              "hash": "7ff14b44df0c570a42c636d73990b3501793693770fd5c6a73fc4a60b283cde8"
+            },
+            {
+              "id": "kishlak-2021-2021-sbornik-huyni-i-kartinki-12",
+              "title": "Я никогда не",
+              "no": 12,
+              "file": "Music/Кишлак/2021 - Сборник хуйни и картинки/12. Я никогда не.mp3",
+              "lyrics": "MusicText/Я никогда не.txt",
+              "syncedLyrics": "lrc/Я никогда не.lrc",
+              "duration": 73.1,
+              "size": 3383688,
+              "hash": "7d0c914d7307072ac60da901390d01fa8ff822e32f9a9132f41d456b4e5677d8"
+            },
+            {
+              "id": "kishlak-2021-2021-sbornik-huyni-i-kartinki-13",
+              "title": "Угу",
+              "no": 13,
+              "file": "Music/Кишлак/2021 - Сборник хуйни и картинки/13. Угу.mp3",
+              "lyrics": "MusicText/Угу.txt",
+              "syncedLyrics": "lrc/Угу.lrc",
+              "duration": 190.4,
+              "size": 8074712,
+              "hash": "1a70cac0322bb9b9efe09d454be3cd532d71b4d9378f64e4d77974a67cce72e2"
+            }
+          ]
+        },
+        {
+          "id": "2021-2021-ya-uebyvayu-v-dzhaz",
+          "title": "Я уёбываю в джаз",
+          "year": 2021,
+          "cover": "Photos/Кишлак/2021 - Я уёбываю в джаз/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2021-2021-ya-uebyvayu-v-dzhaz-1",
+              "title": "Я уёбываю в джаз",
+              "no": 1,
+              "file": "Music/Кишлак/2021 - Я уёбываю в джаз/01. Я уёбываю в джаз.mp3",
+              "lyrics": "MusicText/Я уёбываю в джаз.txt",
+              "syncedLyrics": "lrc/Я уёбываю в джаз.lrc",
+              "duration": 145,
+              "size": 6501525,
+              "hash": "05d9a83e86b0a4541943d36f7ae47a26a3012c9e22295fc48be47ade3ecc5e5d"
+            }
+          ]
+        },
+        {
+          "id": "2021-2021-lava",
+          "title": "lava",
+          "year": 2021,
+          "cover": "Photos/Кишлак/2021 - lava/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2021-2021-lava-1",
+              "title": "lava",
+              "no": 1,
+              "file": "Music/Кишлак/2021 - lava/01. lava.mp3",
+              "lyrics": "MusicText/lava.txt",
+              "syncedLyrics": "lrc/lava.lrc",
+              "duration": 150.8,
+              "size": 6543983,
+              "hash": "64ca5d08d3fe6624fec0462cc8ba793934c54c9aca5e03d23b7976cfb8d4b952"
+            }
+          ]
+        },
+        {
+          "id": "2022-2022-dvinulsya-na-tebe",
+          "title": "ДВИНУЛСЯ НА ТЕБЕ",
+          "year": 2022,
+          "cover": "Photos/Кишлак/2022 - ДВИНУЛСЯ НА ТЕБЕ/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2022-2022-dvinulsya-na-tebe-1",
+              "title": "ДВИНУЛСЯ НА ТЕБЕ",
+              "no": 1,
+              "file": "Music/Кишлак/2022 - ДВИНУЛСЯ НА ТЕБЕ/01. ДВИНУЛСЯ НА ТЕБЕ.mp3",
+              "lyrics": "MusicText/ДВИНУЛСЯ НА ТЕБЕ.txt",
+              "syncedLyrics": "lrc/ДВИНУЛСЯ НА ТЕБЕ.lrc",
+              "duration": 146.6,
+              "size": 6372785,
+              "hash": "52aa64c7f8ddd31e209d6192075dd312d1149c65d4c97fdcc8a7bda27cf02278"
+            }
+          ]
+        },
+        {
+          "id": "2022-2022-zpsn",
+          "title": "ЗПСН",
+          "year": 2022,
+          "cover": "Photos/Кишлак/2022 - ЗПСН/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2022-2022-zpsn-1",
+              "title": "ЗПСН",
+              "no": 1,
+              "file": "Music/Кишлак/2022 - ЗПСН/01. ЗПСН.mp3",
+              "lyrics": "MusicText/ЗПСН.txt",
+              "syncedLyrics": "lrc/ЗПСН.lrc",
+              "duration": 169.6,
+              "size": 7079648,
+              "hash": "bc5715088da729732396acd0df622eec3261b409bf3907a035f591839798d6e8"
+            }
+          ]
+        },
+        {
+          "id": "2022-2022-muzyka",
+          "title": "Музыка",
+          "year": 2022,
+          "cover": "Photos/Кишлак/2022 - Музыка/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2022-2022-muzyka-1",
+              "title": "Музыка",
+              "no": 1,
+              "file": "Music/Кишлак/2022 - Музыка/01. Музыка.mp3",
+              "lyrics": "MusicText/Музыка.txt",
+              "syncedLyrics": "lrc/Музыка.lrc",
+              "duration": 144.8,
+              "size": 6211636,
+              "hash": "d53e6d9c8c9e8cb566aa5a2d539a9a26b1e52a3ffb5fa952d6b85bc40b7d21a9"
+            }
+          ]
+        },
+        {
+          "id": "2022-2022-pacanskiy-emo-rep",
+          "title": "Пацанский эмо-рэп",
+          "year": 2022,
+          "cover": "Photos/Кишлак/2022 - Пацанский эмо-рэп/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2022-2022-pacanskiy-emo-rep-1",
+              "title": "Пацанский эмо-рэп",
+              "no": 1,
+              "file": "Music/Кишлак/2022 - Пацанский эмо-рэп/01. Пацанский эмо-рэп.mp3",
+              "lyrics": "MusicText/Пацанский эмо-рэп.txt",
+              "syncedLyrics": "lrc/Пацанский эмо-рэп.lrc",
+              "duration": 162.5,
+              "size": 6889224,
+              "hash": "30657ff765f0175ee6daf97a1e6b686b71faef29eebb74f1a228fe68c642dd60"
+            },
+            {
+              "id": "kishlak-2022-2022-pacanskiy-emo-rep-2",
+              "title": "Внутри",
+              "no": 2,
+              "file": "Music/Кишлак/2022 - Пацанский эмо-рэп/02. Внутри.mp3",
+              "lyrics": "MusicText/Внутри.txt",
+              "syncedLyrics": "lrc/Внутри.lrc",
+              "duration": 146.4,
+              "size": 6152599,
+              "hash": "54d8779bc025c07a058505dc5f92f57942f293c10694fbf7e73614f68d483f6b"
+            },
+            {
+              "id": "kishlak-2022-2022-pacanskiy-emo-rep-3",
+              "title": "По-старому",
+              "no": 3,
+              "file": "Music/Кишлак/2022 - Пацанский эмо-рэп/03. По-старому.mp3",
+              "lyrics": "MusicText/По-старому.txt",
+              "syncedLyrics": "lrc/По-старому.lrc",
+              "duration": 116.6,
+              "size": 5052438,
+              "hash": "dccc751a74fcedd65d22c249770e8e96ef0c2267853988e1be59891f5bffbca7"
+            },
+            {
+              "id": "kishlak-2022-2022-pacanskiy-emo-rep-4",
+              "title": "Один дома",
+              "no": 4,
+              "file": "Music/Кишлак/2022 - Пацанский эмо-рэп/04. Один дома.mp3",
+              "lyrics": "MusicText/Один дома.txt",
+              "syncedLyrics": "lrc/Один дома.lrc",
+              "duration": 121.5,
+              "size": 5152425,
+              "hash": "087508ee9a197cb99d21d546921dceb166d1de3d85e89c3237834ed5b9045169"
+            }
+          ]
+        },
+        {
+          "id": "2022-2022-eskapist",
+          "title": "Эскапист",
+          "year": 2022,
+          "cover": "Photos/Кишлак/2022 - Эскапист/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2022-2022-eskapist-1",
+              "title": "Самый лучший день",
+              "no": 1,
+              "file": "Music/Кишлак/2022 - Эскапист/01. Самый лучший день.mp3",
+              "lyrics": "MusicText/Самый лучший день.txt",
+              "syncedLyrics": "lrc/Самый лучший день.lrc",
+              "duration": 93.3,
+              "size": 4123059,
+              "hash": "fda07e3e0ff1ad5a0cf38f4875501faebfed2a8c91eab829ebad10f76d7bd506"
+            },
+            {
+              "id": "kishlak-2022-2022-eskapist-2",
+              "title": "Эскапист",
+              "no": 2,
+              "file": "Music/Кишлак/2022 - Эскапист/02. Эскапист.mp3",
+              "lyrics": "MusicText/Эскапист.txt",
+              "syncedLyrics": "lrc/Эскапист.lrc",
+              "duration": 220.4,
+              "size": 9207165,
+              "hash": "60a13d5ce990f0ad0f8eca9693a28e6bb770146fe38a72b16b659267de7fbcaa"
+            },
+            {
+              "id": "kishlak-2022-2022-eskapist-3",
+              "title": "Вьюга",
+              "no": 3,
+              "file": "Music/Кишлак/2022 - Эскапист/03. Вьюга.mp3",
+              "lyrics": "MusicText/Вьюга.txt",
+              "syncedLyrics": "lrc/Вьюга.lrc",
+              "duration": 138.5,
+              "size": 5931627,
+              "hash": "3c5fe1e91702d7b95a77669c57ef109bbb0468e6eb593bd2435da01858e52d52"
+            },
+            {
+              "id": "kishlak-2022-2022-eskapist-4",
+              "title": "Мы не одиноки",
+              "no": 4,
+              "file": "Music/Кишлак/2022 - Эскапист/04. Мы не одиноки.mp3",
+              "lyrics": "MusicText/Мы не одиноки.txt",
+              "syncedLyrics": "lrc/Мы не одиноки.lrc",
+              "duration": 104.8,
+              "size": 4584795,
+              "hash": "126d44db8a5dcf89a11e0a4b2a34831af63d2d8160e6286097607cf46f80232d"
+            },
+            {
+              "id": "kishlak-2022-2022-eskapist-5",
+              "title": "Мир для женщин",
+              "no": 5,
+              "file": "Music/Кишлак/2022 - Эскапист/05. Мир для женщин.mp3",
+              "lyrics": "MusicText/Мир для женщин.txt",
+              "syncedLyrics": "lrc/Мир для женщин.lrc",
+              "duration": 119.2,
+              "size": 5159841,
+              "hash": "7dda20b9ae480d5c6e08a041919601ea55b4fc0a592695c53177f7ab9690c9d4"
+            },
+            {
+              "id": "kishlak-2022-2022-eskapist-6",
+              "title": "Настя",
+              "no": 6,
+              "file": "Music/Кишлак/2022 - Эскапист/06. Настя.mp3",
+              "lyrics": "MusicText/Настя.txt",
+              "syncedLyrics": "lrc/Настя.lrc",
+              "duration": 114.5,
+              "size": 4971627,
+              "hash": "86d18c4621a144e0f84148856e6cfa271a09ac030156dc2983115bdb32b053ca"
+            },
+            {
+              "id": "kishlak-2022-2022-eskapist-7",
+              "title": "Дорогу молодым",
+              "no": 7,
+              "file": "Music/Кишлак/2022 - Эскапист/07. Дорогу молодым.mp3",
+              "lyrics": "MusicText/Дорогу молодым.txt",
+              "syncedLyrics": "lrc/Дорогу молодым.lrc",
+              "duration": 143.7,
+              "size": 6138081,
+              "hash": "4fbcd169cc4f77a6402e251905f94a83d0ecb133cef54c54d233e32593a7cc76"
+            },
+            {
+              "id": "kishlak-2022-2022-eskapist-8",
+              "title": "Километры",
+              "no": 8,
+              "file": "Music/Кишлак/2022 - Эскапист/08. Километры.mp3",
+              "lyrics": "MusicText/Километры.txt",
+              "syncedLyrics": "lrc/Километры.lrc",
+              "duration": 157.9,
+              "size": 6707331,
+              "hash": "07d842154b0bec30c4d6061a8f593b17c7866b9055f0a7aad9a90ab528d508a2"
+            },
+            {
+              "id": "kishlak-2022-2022-eskapist-9",
+              "title": "Бесит бумага",
+              "no": 9,
+              "file": "Music/Кишлак/2022 - Эскапист/09. Бесит бумага.mp3",
+              "lyrics": "MusicText/Бесит бумага.txt",
+              "syncedLyrics": "lrc/Бесит бумага.lrc",
+              "duration": 102.7,
+              "size": 4500309,
+              "hash": "5d98a4442bf7f4eed311183286cde4f4e8756ba46360f3db5cb3fe13ac006c92"
+            },
+            {
+              "id": "kishlak-2022-2022-eskapist-10",
+              "title": "Тень",
+              "no": 10,
+              "file": "Music/Кишлак/2022 - Эскапист/10. Тень.mp3",
+              "lyrics": "MusicText/Тень.txt",
+              "syncedLyrics": "lrc/Тень.lrc",
+              "duration": 126,
+              "size": 5432421,
+              "hash": "2ccff844f6bf4e11597b82056aef31507f503a47b6ff4bcae062e604cd941f87"
+            },
+            {
+              "id": "kishlak-2022-2022-eskapist-11",
+              "title": "Схавала Москва",
+              "no": 11,
+              "file": "Music/Кишлак/2022 - Эскапист/11. Схавала Москва.mp3",
+              "lyrics": "MusicText/Схавала Москва.txt",
+              "syncedLyrics": "lrc/Схавала Москва.lrc",
+              "duration": 124.3,
+              "size": 5362401,
+              "hash": "b4bfa2b08c99f37ccda76e79f2dceced7e6bb819af4c5644ae2db123165cd55a"
+            },
+            {
+              "id": "kishlak-2022-2022-eskapist-12",
+              "title": "Мне говорили",
+              "no": 12,
+              "file": "Music/Кишлак/2022 - Эскапист/12. Мне говорили.mp3",
+              "lyrics": "MusicText/Мне говорили.txt",
+              "syncedLyrics": "lrc/Мне говорили.lrc",
+              "duration": 138.9,
+              "size": 5823837,
+              "hash": "d55ed958174d0c81685aa762394b0b9fae2a789b2ec2d1265b886aed20d68dd1"
+            },
+            {
+              "id": "kishlak-2022-2022-eskapist-13",
+              "title": "Голоса",
+              "no": 13,
+              "file": "Music/Кишлак/2022 - Эскапист/13. Голоса.mp3",
+              "lyrics": "MusicText/Голоса.txt",
+              "syncedLyrics": "lrc/Голоса.lrc",
+              "duration": 127.9,
+              "size": 5506353,
+              "hash": "60834bbda68afe87515788731ad0646b1c3a5431e5e91ab6c6f2b9e7f7dc8398"
+            }
+          ]
+        },
+        {
+          "id": "2023-2023-apnoe",
+          "title": "Апноэ",
+          "year": 2023,
+          "cover": "Photos/Кишлак/2023 - Апноэ/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2023-2023-apnoe-1",
+              "title": "Апноэ",
+              "no": 1,
+              "file": "Music/Кишлак/2023 - Апноэ/01. Апноэ.mp3",
+              "lyrics": "MusicText/Апноэ.txt",
+              "syncedLyrics": "lrc/Апноэ.lrc",
+              "duration": 149.9,
+              "size": 6756103,
+              "hash": "40c44b8a5778c1154a3a98427a163b33e9bd0eeb23861c309723bcc19d283b9e"
+            }
+          ]
+        },
+        {
+          "id": "2023-2023-boleyu-toboy",
+          "title": "Болею тобой",
+          "year": 2023,
+          "cover": "Photos/Кишлак/2023 - Болею тобой/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2023-2023-boleyu-toboy-1",
+              "title": "Болею тобой",
+              "no": 1,
+              "file": "Music/Кишлак/2023 - Болею тобой/01. Болею тобой.mp3",
+              "lyrics": "MusicText/Болею тобой.txt",
+              "syncedLyrics": "lrc/Болею тобой.lrc",
+              "duration": 142.2,
+              "size": 6166049,
+              "hash": "78a22080728fc2331ad8bca2f2dfe37146abae5b9ffe6d5c3c5f869a9ae03db4"
+            }
+          ]
+        },
+        {
+          "id": "2023-2023-marina-oboykina",
+          "title": "Марина Обойкина",
+          "year": 2023,
+          "cover": "Photos/Кишлак/2023 - Марина Обойкина/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2023-2023-marina-oboykina-1",
+              "title": "Марина Обойкина",
+              "no": 1,
+              "file": "Music/Кишлак/2023 - Марина Обойкина/01. Марина Обойкина.mp3",
+              "lyrics": "MusicText/Марина Обойкина.txt",
+              "syncedLyrics": "lrc/Марина Обойкина.lrc",
+              "duration": 120,
+              "size": 5490051,
+              "hash": "d87d1e94adbabadc462468cb6574943b87942693f6e0426d52ddaa7655fda989"
+            }
+          ]
+        },
+        {
+          "id": "2023-2023-skorost-sveta",
+          "title": "Скорость света",
+          "year": 2023,
+          "cover": "Photos/Кишлак/2023 - Скорость света/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2023-2023-skorost-sveta-1",
+              "title": "Скорость света",
+              "no": 1,
+              "file": "Music/Кишлак/2023 - Скорость света/01. Скорость света.mp3",
+              "lyrics": "MusicText/Скорость света.txt",
+              "syncedLyrics": "lrc/Скорость света.lrc",
+              "duration": 197.1,
+              "size": 8778548,
+              "hash": "289aa2e4d2067f461796869d1d46bfcecae8e8e7f504b6dbf192cddeb6a90ad3"
+            }
+          ]
+        },
+        {
+          "id": "2023-2023-shik2",
+          "title": "СХИК2",
+          "year": 2023,
+          "cover": "Photos/Кишлак/2023 - СХИК2/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2023-2023-shik2-1",
+              "title": "Все, о чем мечтал (Intro 1)",
+              "no": 1,
+              "file": "Music/Кишлак/2023 - СХИК2/01. Все, о чем мечтал (Intro 1).mp3",
+              "lyrics": "MusicText/Все, о чем мечтал (Intro 1).txt",
+              "syncedLyrics": "lrc/Все, о чем мечтал (Intro 1).lrc",
+              "duration": 168,
+              "size": 7243457,
+              "hash": "8d067df0d6f0a48054c8b47452507f4f9cb177f99e538ddc8800e9877e4460a7"
+            },
+            {
+              "id": "kishlak-2023-2023-shik2-3",
+              "title": "Ржавый",
+              "no": 3,
+              "file": "Music/Кишлак/2023 - СХИК2/03. Ржавый.mp3",
+              "lyrics": "MusicText/Ржавый.txt",
+              "syncedLyrics": "lrc/Ржавый.lrc",
+              "duration": 140.7,
+              "size": 5939459,
+              "hash": "de9f6e6c6d237ebaa215e9b5bcf8b3af3dec4a6da04af405c59f94c2482ba01d"
+            },
+            {
+              "id": "kishlak-2023-2023-shik2-4",
+              "title": "Грязный Кайф",
+              "no": 4,
+              "file": "Music/Кишлак/2023 - СХИК2/04. Грязный Кайф.mp3",
+              "lyrics": "MusicText/Грязный Кайф.txt",
+              "syncedLyrics": "lrc/Грязный Кайф.lrc",
+              "duration": 167,
+              "size": 7461845,
+              "hash": "aef26f752363db0c2ce9dd2b665a9c16ea6a7d73879e6beccd80fce166760614"
+            },
+            {
+              "id": "kishlak-2023-2023-shik2-5",
+              "title": "Мне хуево",
+              "no": 5,
+              "file": "Music/Кишлак/2023 - СХИК2/05. Мне хуево.mp3",
+              "lyrics": "MusicText/Мне хуево.txt",
+              "syncedLyrics": "lrc/Мне хуево.lrc",
+              "duration": 151.2,
+              "size": 4731549,
+              "hash": "3d8eeefb9154d6173afa8e379ec3f9aa29ca5b18ed6986432f8c34eb550b2957"
+            },
+            {
+              "id": "kishlak-2023-2023-shik2-6",
+              "title": "Я утонул в своей ванной",
+              "no": 6,
+              "file": "Music/Кишлак/2023 - СХИК2/06. Я утонул в своей ванной.mp3",
+              "lyrics": "MusicText/Я утонул в своей ванной.txt",
+              "syncedLyrics": "lrc/Я утонул в своей ванной.lrc",
+              "duration": 167.9,
+              "size": 7237685,
+              "hash": "486df1254c58b2aa150f716926b001b441e90749b87b77cd2557fb4e39eda8ad"
+            },
+            {
+              "id": "kishlak-2023-2023-shik2-7",
+              "title": "Холодно",
+              "no": 7,
+              "file": "Music/Кишлак/2023 - СХИК2/07. Холодно.mp3",
+              "lyrics": "MusicText/Холодно.txt",
+              "syncedLyrics": "lrc/Холодно.lrc",
+              "duration": 200.9,
+              "size": 8558845,
+              "hash": "9b4fdf376fe61a050c47373620391a89ffc64ba9b4c5df2ffd52b30cc5e6e343"
+            },
+            {
+              "id": "kishlak-2023-2023-shik2-8",
+              "title": "Мнение",
+              "no": 8,
+              "file": "Music/Кишлак/2023 - СХИК2/08. Мнение.mp3",
+              "lyrics": "MusicText/Мнение.txt",
+              "syncedLyrics": "lrc/Мнение.lrc",
+              "duration": 158.7,
+              "size": 6870047,
+              "hash": "b8d98e6a5a4f74bf684d5ab9ab1e7a7e5675d91794c36114311912f4cafadc57"
+            },
+            {
+              "id": "kishlak-2023-2023-shik2-9",
+              "title": "Молча",
+              "no": 9,
+              "file": "Music/Кишлак/2023 - СХИК2/09. Молча.mp3",
+              "lyrics": "MusicText/Молча.txt",
+              "syncedLyrics": "lrc/Молча.lrc",
+              "duration": 136.9,
+              "size": 5999173,
+              "hash": "21498778f6203bd0d8e6a3e88daa906e0f71fd5f295844281304fcc9aafeacfe"
+            },
+            {
+              "id": "kishlak-2023-2023-shik2-10",
+              "title": "Зависима",
+              "no": 10,
+              "file": "Music/Кишлак/2023 - СХИК2/10. Зависима.mp3",
+              "lyrics": "MusicText/Зависима.txt",
+              "syncedLyrics": "lrc/Зависима.lrc",
+              "duration": 170,
+              "size": 7323983,
+              "hash": "fb97eb2886c7970d0b7d50f8570848aea34126b0daf162f64c82965141d81ef3"
+            },
+            {
+              "id": "kishlak-2023-2023-shik2-11",
+              "title": "Фобия",
+              "no": 11,
+              "file": "Music/Кишлак/2023 - СХИК2/11. Фобия.mp3",
+              "lyrics": "MusicText/Фобия.txt",
+              "syncedLyrics": "lrc/Фобия.lrc",
+              "duration": 140.6,
+              "size": 6147157,
+              "hash": "0b215812f09decab8b381bf5a07941cc8f0913dbe385ac2c0e0aae54ff8fbbd2"
+            },
+            {
+              "id": "kishlak-2023-2023-shik2-12",
+              "title": "Шмон",
+              "no": 12,
+              "file": "Music/Кишлак/2023 - СХИК2/12. Шмон.mp3",
+              "lyrics": "MusicText/Шмон.txt",
+              "syncedLyrics": "lrc/Шмон.lrc",
+              "duration": 174.9,
+              "size": 7518839,
+              "hash": "c4225064f2d1a4a6a0413ee4ebe7580060aa9150e1171a8ed83199fd48c2984e"
+            },
+            {
+              "id": "kishlak-2023-2023-shik2-13",
+              "title": "Светлячок",
+              "no": 13,
+              "file": "Music/Кишлак/2023 - СХИК2/13. Светлячок.mp3",
+              "lyrics": "MusicText/Светлячок.txt",
+              "syncedLyrics": "lrc/Светлячок.lrc",
+              "duration": 117.7,
+              "size": 5231189,
+              "hash": "817a01b02ffa82abb861aafb729e6eeb5dcb3523532bdfc1501d45b4f0b08aa9"
+            },
+            {
+              "id": "kishlak-2023-2023-shik2-14",
+              "title": "15 препаратов",
+              "no": 14,
+              "file": "Music/Кишлак/2023 - СХИК2/14. 15 препаратов.mp3",
+              "lyrics": "MusicText/15 препаратов.txt",
+              "syncedLyrics": "lrc/15 препаратов.lrc",
+              "duration": 99.1,
+              "size": 4250096,
+              "hash": "315d78da846c6083433d8745a71874f6995abff2b3581fd1e968d828ca9f67d2"
+            },
+            {
+              "id": "kishlak-2023-2023-shik2-15",
+              "title": "25 (Interlude)",
+              "no": 15,
+              "file": "Music/Кишлак/2023 - СХИК2/15. 25 (Interlude).mp3",
+              "lyrics": "MusicText/25 (Interlude).txt",
+              "syncedLyrics": "lrc/25 (Interlude).lrc",
+              "duration": 125.3,
+              "size": 5371768,
+              "hash": "0a3c4c0b1b64717f8d49d6d87783e51384b272edb510797a969c5a858686050c"
+            },
+            {
+              "id": "kishlak-2023-2023-shik2-16",
+              "title": "Кодировка",
+              "no": 16,
+              "file": "Music/Кишлак/2023 - СХИК2/16. Кодировка.mp3",
+              "lyrics": "MusicText/Кодировка.txt",
+              "syncedLyrics": "lrc/Кодировка.lrc",
+              "duration": 143.1,
+              "size": 6245105,
+              "hash": "ce584f0e1c341536d6078b8e3b8ccbae1e81deaa9a3088c3798dcd3374717baf"
+            },
+            {
+              "id": "kishlak-2023-2023-shik2-17",
+              "title": "Романтика",
+              "no": 17,
+              "file": "Music/Кишлак/2023 - СХИК2/17. Романтика.mp3",
+              "lyrics": "MusicText/Романтика.txt",
+              "syncedLyrics": "lrc/Романтика.lrc",
+              "duration": 121.8,
+              "size": 5393441,
+              "hash": "9d9242c9234665c099b2556125bb24a54bd7cbe6e0f1ef2b51bdfb8623bef6c2"
+            },
+            {
+              "id": "kishlak-2023-2023-shik2-18",
+              "title": "Скучно",
+              "no": 18,
+              "file": "Music/Кишлак/2023 - СХИК2/18. Скучно.mp3",
+              "lyrics": "MusicText/Скучно.txt",
+              "syncedLyrics": "lrc/Скучно.lrc",
+              "duration": 162.2,
+              "size": 7009091,
+              "hash": "88a43c8183f2bd2f043974ad6cd14861d52f87809aba9de2bfd06f472521c4dc"
+            },
+            {
+              "id": "kishlak-2023-2023-shik2-19",
+              "title": "Я все",
+              "no": 19,
+              "file": "Music/Кишлак/2023 - СХИК2/19. Я все.mp3",
+              "lyrics": "MusicText/Я все.txt",
+              "syncedLyrics": "lrc/Я все.lrc",
+              "duration": 187.1,
+              "size": 8006525,
+              "hash": "f923aca71b196d369b64cb01206c7ed50134a47e2dae72bddc4ff06680f195d8"
+            }
+          ]
+        },
+        {
+          "id": "2024-2024-gromko",
+          "title": "Громко",
+          "year": 2024,
+          "cover": "Photos/Кишлак/2024 - Громко/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2024-2024-gromko-1",
+              "title": "Громко",
+              "no": 1,
+              "file": "Music/Кишлак/2024 - Громко/01. Громко.mp3",
+              "lyrics": "MusicText/Громко.txt",
+              "syncedLyrics": "lrc/Громко.lrc",
+              "duration": 185.6,
+              "size": 7951866,
+              "hash": "263cc3c1b1449ddd648a3aef1ff66f017b64095f52076dca1fa3deaec3afce2a"
+            }
+          ]
+        },
+        {
+          "id": "2024-2024-otmena",
+          "title": "Отмена",
+          "year": 2024,
+          "cover": "Photos/Кишлак/2024 - Отмена/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2024-2024-otmena-1",
+              "title": "Отмена",
+              "no": 1,
+              "file": "Music/Кишлак/2024 - Отмена/01. Отмена.mp3",
+              "lyrics": "MusicText/Отмена.txt",
+              "syncedLyrics": "lrc/Отмена.lrc",
+              "duration": 143.7,
+              "size": 6516532,
+              "hash": "855550d5890996e17246229c5835acc4a32c368f7ef44f96a21214a10a06eaa0"
+            }
+          ]
+        },
+        {
+          "id": "2024-2024-pacanskiy-emo-rep-2",
+          "title": "Пацанский эмо рэп 2",
+          "year": 2024,
+          "cover": "Photos/Кишлак/2024 - Пацанский эмо рэп 2/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2024-2024-pacanskiy-emo-rep-2-1",
+              "title": "Это второй",
+              "no": 1,
+              "file": "Music/Кишлак/2024 - Пацанский эмо рэп 2/01. Это второй.mp3",
+              "lyrics": "MusicText/Это второй.txt",
+              "syncedLyrics": "lrc/Это второй.lrc",
+              "duration": 135,
+              "size": 5782567,
+              "hash": "4974438860680e6820e32de9e7fe74f533ab13a9b8dc7915e87321cbae361aca"
+            },
+            {
+              "id": "kishlak-2024-2024-pacanskiy-emo-rep-2-2",
+              "title": "Первый миллион",
+              "no": 2,
+              "file": "Music/Кишлак/2024 - Пацанский эмо рэп 2/02. Первый миллион.mp3",
+              "lyrics": "MusicText/Первый миллион.txt",
+              "syncedLyrics": "lrc/Первый миллион.lrc",
+              "duration": 105.6,
+              "size": 4604455,
+              "hash": "04675f6b8d2cc564105e829363635d733e6e2f529ee5d2cd64857345dcacc0cf"
+            },
+            {
+              "id": "kishlak-2024-2024-pacanskiy-emo-rep-2-3",
+              "title": "Все будет нормально",
+              "no": 3,
+              "file": "Music/Кишлак/2024 - Пацанский эмо рэп 2/03. Все будет нормально.mp3",
+              "lyrics": "MusicText/Все будет нормально.txt",
+              "syncedLyrics": "lrc/Все будет нормально.lrc",
+              "duration": 117.7,
+              "size": 5091229,
+              "hash": "3eab5f138823e756b8f3e6e3c7485ec776631631ea58cc0f5cb11926da2a8f5b"
+            },
+            {
+              "id": "kishlak-2024-2024-pacanskiy-emo-rep-2-4",
+              "title": "Стиральная машина",
+              "no": 4,
+              "file": "Music/Кишлак/2024 - Пацанский эмо рэп 2/04. Стиральная машина.mp3",
+              "lyrics": "MusicText/Стиральная машина.txt",
+              "syncedLyrics": "lrc/Стиральная машина.lrc",
+              "duration": 128.6,
+              "size": 6157802,
+              "hash": "fb013abd389cd2f4efc310213937e83848196176d80f9bfed0c45a5f1ea7f3e0"
+            },
+            {
+              "id": "kishlak-2024-2024-pacanskiy-emo-rep-2-5",
+              "title": "Клуб 27",
+              "no": 5,
+              "file": "Music/Кишлак/2024 - Пацанский эмо рэп 2/05. Клуб 27.mp3",
+              "lyrics": "MusicText/Клуб 27.txt",
+              "syncedLyrics": "lrc/Клуб 27.lrc",
+              "duration": 143.2,
+              "size": 6109909,
+              "hash": "270afbdc58cc865cd9772e00d448df89102de23e6bf0c3bee014c69ca6e38a66"
+            },
+            {
+              "id": "kishlak-2024-2024-pacanskiy-emo-rep-2-6",
+              "title": "Хаусхолд",
+              "no": 6,
+              "file": "Music/Кишлак/2024 - Пацанский эмо рэп 2/06. Хаусхолд.mp3",
+              "lyrics": "MusicText/Хаусхолд.txt",
+              "syncedLyrics": "lrc/Хаусхолд.lrc",
+              "duration": 148.5,
+              "size": 6322819,
+              "hash": "b90537d1d9d787a4c195899bfeaddc0f8e8bd3184a1ba4e77e3664d47888042c"
+            },
+            {
+              "id": "kishlak-2024-2024-pacanskiy-emo-rep-2-7",
+              "title": "Почему я иду",
+              "no": 7,
+              "file": "Music/Кишлак/2024 - Пацанский эмо рэп 2/07. Почему я иду.mp3",
+              "lyrics": "MusicText/Почему я иду.txt",
+              "syncedLyrics": "lrc/Почему я иду.lrc",
+              "duration": 112.2,
+              "size": 4869427,
+              "hash": "5f106b184c4b74e55615f90ec044b4d7813d90ecd4141f1966661107cc8fc078"
+            },
+            {
+              "id": "kishlak-2024-2024-pacanskiy-emo-rep-2-8",
+              "title": "Робот",
+              "no": 8,
+              "file": "Music/Кишлак/2024 - Пацанский эмо рэп 2/08. Робот.mp3",
+              "lyrics": "MusicText/Робот.txt",
+              "syncedLyrics": "lrc/Робот.lrc",
+              "duration": 126,
+              "size": 5422321,
+              "hash": "1f841e6aa795b7f53cdd484af109159316e10377306bce77d44932932c44f2bd"
+            },
+            {
+              "id": "kishlak-2024-2024-pacanskiy-emo-rep-2-9",
+              "title": "Любовь",
+              "no": 9,
+              "file": "Music/Кишлак/2024 - Пацанский эмо рэп 2/09. Любовь.mp3",
+              "lyrics": "MusicText/Любовь.txt",
+              "syncedLyrics": "lrc/Любовь.lrc",
+              "duration": 112.5,
+              "size": 4880887,
+              "hash": "94950f1649cc5bd112ead13071a52db803dc92b2782c58ec1b9a67da42306adc"
+            },
+            {
+              "id": "kishlak-2024-2024-pacanskiy-emo-rep-2-10",
+              "title": "Музыки больше не будет",
+              "no": 10,
+              "file": "Music/Кишлак/2024 - Пацанский эмо рэп 2/10. Музыки больше не будет.mp3",
+              "lyrics": "MusicText/Музыки больше не будет.txt",
+              "syncedLyrics": "lrc/Музыки больше не будет.lrc",
+              "duration": 117.4,
+              "size": 5078959,
+              "hash": "a195ff82e90e3fa0d461e539302b0714da9e47d6643b4887e95d2c06fa60b8d3"
+            }
+          ]
+        },
+        {
+          "id": "2024-2024-stiralnaya-mashina",
+          "title": "Стиральная машина",
+          "year": 2024,
+          "cover": "Photos/Кишлак/2024 - Стиральная машина/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2024-2024-stiralnaya-mashina-1",
+              "title": "Стиральная машина",
+              "no": 1,
+              "file": "Music/Кишлак/2024 - Стиральная машина/01. Стиральная машина.mp3",
+              "lyrics": "MusicText/Стиральная машина.txt",
+              "syncedLyrics": "lrc/Стиральная машина.lrc",
+              "duration": 128.6,
+              "size": 6157802,
+              "hash": "fb013abd389cd2f4efc310213937e83848196176d80f9bfed0c45a5f1ea7f3e0"
+            }
+          ]
+        },
+        {
+          "id": "2024-2024-stigmata",
+          "title": "STIGMATA",
+          "year": 2024,
+          "cover": "Photos/Кишлак/2024 - STIGMATA/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2024-2024-stigmata-1",
+              "title": "STIGMATA",
+              "no": 1,
+              "file": "Music/Кишлак/2024 - STIGMATA/01. STIGMATA.mp3",
+              "lyrics": "MusicText/STIGMATA.txt",
+              "syncedLyrics": "lrc/STIGMATA.lrc",
+              "duration": 222.2,
+              "size": 9568676,
+              "hash": "a37686549865053489627a1849ca388a75d1a6c109e9293b411776c10fd65d2d"
+            }
+          ]
+        },
+        {
+          "id": "2025-2025-02-06-2022",
+          "title": "02.06.2022",
+          "year": 2025,
+          "cover": "Photos/Кишлак/2025 - 02.06.2022/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2025-2025-02-06-2022-1",
+              "title": "Ростов",
+              "no": 1,
+              "file": "Music/Кишлак/2025 - 02.06.2022/01. Ростов.mp3",
+              "lyrics": "MusicText/Ростов.txt",
+              "syncedLyrics": "lrc/Ростов.lrc",
+              "duration": 111.2,
+              "size": 4967377,
+              "hash": "59df4a861f271867d127395e291e34de363bd5d6c43ff600ab2f7ea881a2811c"
+            },
+            {
+              "id": "kishlak-2025-2025-02-06-2022-2",
+              "title": "На двоих",
+              "no": 2,
+              "file": "Music/Кишлак/2025 - 02.06.2022/02. На двоих.mp3",
+              "lyrics": "MusicText/На двоих.txt",
+              "syncedLyrics": "lrc/На двоих.lrc",
+              "duration": 142.6,
+              "size": 6223225,
+              "hash": "26a76a64c2affd8afcb026a67debb97de26df166889e2e142574fc94c2004aee"
+            }
+          ]
+        },
+        {
+          "id": "2025-2025-zakoldovala",
+          "title": "Заколдовала",
+          "year": 2025,
+          "cover": "Photos/Кишлак/2025 - Заколдовала/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2025-2025-zakoldovala-1",
+              "title": "Заколдовала",
+              "no": 1,
+              "file": "Music/Кишлак/2025 - Заколдовала/01. Заколдовала.mp3",
+              "lyrics": "MusicText/Заколдовала.txt",
+              "syncedLyrics": "lrc/Заколдовала.lrc",
+              "duration": 138.9,
+              "size": 5724820,
+              "hash": "631d91b8b2348b51e4473af08ed12e1da543af69e04583d9e4901d2a661621eb"
+            }
+          ]
+        },
+        {
+          "id": "2025-2025-zvezdy-ne-plachut",
+          "title": "Звезды не плачут!",
+          "year": 2025,
+          "cover": "Photos/Кишлак/2025 - Звезды не плачут!/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2025-2025-zvezdy-ne-plachut-1",
+              "title": "Звезды не плачут!",
+              "no": 1,
+              "file": "Music/Кишлак/2025 - Звезды не плачут!/01. Звезды не плачут!.mp3",
+              "lyrics": "MusicText/Звезды не плачут!.txt",
+              "syncedLyrics": "lrc/Звезды не плачут!.lrc",
+              "duration": 148.2,
+              "size": 7016355,
+              "hash": "d0419fd125c0964eb46ef7ecc7018e6696df12c649f77b42041f58b24e716fbb"
+            }
+          ]
+        },
+        {
+          "id": "2025-2025-kazhdoy-kletkoy",
+          "title": "Каждой Клеткой",
+          "year": 2025,
+          "cover": "Photos/Кишлак/2025 - Каждой Клеткой/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2025-2025-kazhdoy-kletkoy-1",
+              "title": "Каждой Клеткой",
+              "no": 1,
+              "file": "Music/Кишлак/2025 - Каждой Клеткой/01. Каждой Клеткой.mp3",
+              "lyrics": "MusicText/Каждой Клеткой.txt",
+              "syncedLyrics": "lrc/Каждой Клеткой.lrc",
+              "duration": 122.7,
+              "size": 5689928,
+              "hash": "5f5a38bd74077fa54c9b3f8121e620e02a21d2727488ce112896547715822c1d"
+            }
+          ]
+        },
+        {
+          "id": "2025-2025-na-bare",
+          "title": "На баре",
+          "year": 2025,
+          "cover": "Photos/Кишлак/2025 - На баре/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2025-2025-na-bare-1",
+              "title": "На баре",
+              "no": 1,
+              "file": "Music/Кишлак/2025 - На баре/01. На баре.mp3",
+              "lyrics": "MusicText/На баре.txt",
+              "syncedLyrics": "lrc/На баре.lrc",
+              "duration": 153.3,
+              "size": 6865681,
+              "hash": "11dd82d34a1268f96eed6ca115b7e4ff2b01fd425858222a943311b0737399d9"
+            }
+          ]
+        },
+        {
+          "id": "2025-2025-suschestvo",
+          "title": "Существо",
+          "year": 2025,
+          "cover": "Photos/Кишлак/2025 - Существо/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2025-2025-suschestvo-1",
+              "title": "Существо",
+              "no": 1,
+              "file": "Music/Кишлак/2025 - Существо/01. Существо.mp3",
+              "lyrics": "MusicText/Существо.txt",
+              "syncedLyrics": "lrc/Существо.lrc",
+              "duration": 180.3,
+              "size": 7509045,
+              "hash": "602e5b136ae4f74dd1e3370a1b719d6b1817e4ced09e1a3e9489c9aa7ae9c881"
+            }
+          ]
+        },
+        {
+          "id": "2025-2025-popsa-2025",
+          "title": "POPSA 2025",
+          "year": 2025,
+          "cover": "Photos/Кишлак/2025 - POPSA 2025/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2025-2025-popsa-2025-1",
+              "title": "Танцуй (intro)",
+              "no": 1,
+              "file": "Music/Кишлак/2025 - POPSA 2025/01. Танцуй (intro).mp3",
+              "lyrics": "MusicText/Танцуй (intro).txt",
+              "syncedLyrics": "lrc/Танцуй (intro).lrc",
+              "duration": 127.6,
+              "size": 5310680,
+              "hash": "fdfc36b13db6e1b576150fe2acf2c9cc2d1143f1385b3361a3d2ad3090723c44"
+            },
+            {
+              "id": "kishlak-2025-2025-popsa-2025-2",
+              "title": "Маки и розы",
+              "no": 2,
+              "file": "Music/Кишлак/2025 - POPSA 2025/02. Маки и розы.mp3",
+              "lyrics": "MusicText/Маки и розы.txt",
+              "syncedLyrics": "lrc/Маки и розы.lrc",
+              "duration": 174,
+              "size": 7167654,
+              "hash": "2ea2a091baf89dfceb0ea1dd54cea7ec5056a9797cc4d8eb8961fba37167ce10"
+            },
+            {
+              "id": "kishlak-2025-2025-popsa-2025-3",
+              "title": "Самые модные",
+              "no": 3,
+              "file": "Music/Кишлак/2025 - POPSA 2025/03. Самые модные.mp3",
+              "lyrics": "MusicText/Самые модные.txt",
+              "syncedLyrics": "lrc/Самые модные.lrc",
+              "duration": 172,
+              "size": 7087784,
+              "hash": "5aa916e4290c845605b346a4a16887f9eba2fc06b8a664b9f70dba21c6273d85"
+            },
+            {
+              "id": "kishlak-2025-2025-popsa-2025-4",
+              "title": "Дыма",
+              "no": 4,
+              "file": "Music/Кишлак/2025 - POPSA 2025/04. Дыма.mp3",
+              "lyrics": "MusicText/Дыма.txt",
+              "syncedLyrics": "lrc/Дыма.lrc",
+              "duration": 180.7,
+              "size": 7436216,
+              "hash": "674753a73488bfd17a6930c46cd16bcad073562955d4aa4231b0bdb4df98a718"
+            },
+            {
+              "id": "kishlak-2025-2025-popsa-2025-5",
+              "title": "Голливуд",
+              "no": 5,
+              "file": "Music/Кишлак/2025 - POPSA 2025/05. Голливуд.mp3",
+              "lyrics": "MusicText/Голливуд.txt",
+              "syncedLyrics": "lrc/Голливуд.lrc",
+              "duration": 175.6,
+              "size": 7229096,
+              "hash": "7f3c6d14a0d19c4dce17fa68acb6aa6bd76dbf46a840427fd4171db6304fb094"
+            },
+            {
+              "id": "kishlak-2025-2025-popsa-2025-6",
+              "title": "На время",
+              "no": 6,
+              "file": "Music/Кишлак/2025 - POPSA 2025/06. На время.mp3",
+              "lyrics": "MusicText/На время.txt",
+              "duration": 131.1,
+              "size": 5450944,
+              "hash": "bbec1e02a83f395935034878ab973af4620d2a15bcc4d86d0ae99c788ec0c817"
+            },
+            {
+              "id": "kishlak-2025-2025-popsa-2025-7",
+              "title": "Заколдовала",
+              "no": 7,
+              "file": "Music/Кишлак/2025 - POPSA 2025/07. Заколдовала.mp3",
+              "lyrics": "MusicText/Заколдовала.txt",
+              "syncedLyrics": "lrc/Заколдовала.lrc",
+              "duration": 138.9,
+              "size": 5724820,
+              "hash": "631d91b8b2348b51e4473af08ed12e1da543af69e04583d9e4901d2a661621eb"
+            },
+            {
+              "id": "kishlak-2025-2025-popsa-2025-8",
+              "title": "Жопа",
+              "no": 8,
+              "file": "Music/Кишлак/2025 - POPSA 2025/08. Жопа.mp3",
+              "lyrics": "MusicText/Жопа.txt",
+              "duration": 138,
+              "size": 5727416,
+              "hash": "d1ab159f1a3a08965a451a96e2721905e9d8d328d407b084e41cab7b5b25b159"
+            },
+            {
+              "id": "kishlak-2025-2025-popsa-2025-9",
+              "title": "Спили мои рога",
+              "no": 9,
+              "file": "Music/Кишлак/2025 - POPSA 2025/09. Спили мои рога.mp3",
+              "lyrics": "MusicText/Спили мои рога.txt",
+              "syncedLyrics": "lrc/Спили мои рога.lrc",
+              "duration": 158.6,
+              "size": 6552236,
+              "hash": "3beb82c4200a592d9494ef07c64330fc8e8c79446c746211a413be1b886b331b"
+            },
+            {
+              "id": "kishlak-2025-2025-popsa-2025-10",
+              "title": "Напомни, что я счастлив",
+              "no": 10,
+              "file": "Music/Кишлак/2025 - POPSA 2025/10. Напомни, что я счастлив.mp3",
+              "lyrics": "MusicText/Напомни, что я счастлив.txt",
+              "duration": 155.8,
+              "size": 6439830,
+              "hash": "cb89e011e95d2e74036aaa51d038fd0e1addc93bcb7e4c4383f74a369b7ae4b2"
+            }
+          ]
+        },
+        {
+          "id": "2026-2026-vdps",
+          "title": "ВДПС",
+          "year": 2026,
+          "cover": "Photos/Кишлак/2026 - ВДПС/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2026-2026-vdps-1",
+              "title": "Интро",
+              "no": 1,
+              "file": "Music/Кишлак/2026 - ВДПС/01. Интро.mp3",
+              "lyrics": "MusicText/Интро.txt",
+              "syncedLyrics": "lrc/Интро.lrc",
+              "duration": 139.8,
+              "size": 6364736,
+              "hash": "14320a86a31681b7ee1fbf568a76bf84e4508756a3a09a13b0f416e6e33cfa05"
+            },
+            {
+              "id": "kishlak-2026-2026-vdps-2",
+              "title": "Гордыня",
+              "no": 2,
+              "file": "Music/Кишлак/2026 - ВДПС/02. Гордыня.mp3",
+              "lyrics": "MusicText/Гордыня.txt",
+              "syncedLyrics": "lrc/Гордыня.lrc",
+              "duration": 211.2,
+              "size": 9221708,
+              "hash": "2768c57680d9cb58d1562b0710edeabbc9d1fd2e3b6f265b7ca7b20de7f2c350"
+            },
+            {
+              "id": "kishlak-2026-2026-vdps-3",
+              "title": "Жадность",
+              "no": 3,
+              "file": "Music/Кишлак/2026 - ВДПС/03. Жадность.mp3",
+              "lyrics": "MusicText/Жадность.txt",
+              "syncedLyrics": "lrc/Жадность.lrc",
+              "duration": 184.5,
+              "size": 8154194,
+              "hash": "b6ae80d86037f93382a51539dac12cc91ea8b8495d4c8f456ccab58ddbc5239f"
+            },
+            {
+              "id": "kishlak-2026-2026-vdps-4",
+              "title": "Похоть",
+              "no": 4,
+              "file": "Music/Кишлак/2026 - ВДПС/04. Похоть.mp3",
+              "lyrics": "MusicText/Похоть.txt",
+              "syncedLyrics": "lrc/Похоть.lrc",
+              "duration": 168,
+              "size": 7493702,
+              "hash": "8e320213e27ae3aea6a687360bb92da9f794f88fd8ee7c410c90e20595699ca1"
+            },
+            {
+              "id": "kishlak-2026-2026-vdps-5",
+              "title": "Зависть",
+              "no": 5,
+              "file": "Music/Кишлак/2026 - ВДПС/05. Зависть.mp3",
+              "lyrics": "MusicText/Зависть.txt",
+              "syncedLyrics": "lrc/Зависть.lrc",
+              "duration": 163.5,
+              "size": 7313228,
+              "hash": "30e6688d66fbe44ff5bbf71b68ec2f388ac95a9e3f9307d32643c9c3a1a28ee3"
+            },
+            {
+              "id": "kishlak-2026-2026-vdps-6",
+              "title": "Чревоугодие",
+              "no": 6,
+              "file": "Music/Кишлак/2026 - ВДПС/06. Чревоугодие.mp3",
+              "lyrics": "MusicText/Чревоугодие.txt",
+              "syncedLyrics": "lrc/Чревоугодие.lrc",
+              "duration": 152.8,
+              "size": 6883172,
+              "hash": "c0de2d29866c7d7ee964034140bb117a5ac3a590e3669eedc964062270dce1b4"
+            },
+            {
+              "id": "kishlak-2026-2026-vdps-7",
+              "title": "Гнев",
+              "no": 7,
+              "file": "Music/Кишлак/2026 - ВДПС/07. Гнев.mp3",
+              "lyrics": "MusicText/Гнев.txt",
+              "syncedLyrics": "lrc/Гнев.lrc",
+              "duration": 188.9,
+              "size": 8326970,
+              "hash": "414876fa99f98f76392806f5bd71fa4bc0bc63a36f19390467d9cd751435938a"
+            },
+            {
+              "id": "kishlak-2026-2026-vdps-8",
+              "title": "Лень",
+              "no": 8,
+              "file": "Music/Кишлак/2026 - ВДПС/08. Лень.mp3",
+              "lyrics": "MusicText/Лень.txt",
+              "syncedLyrics": "lrc/Лень.lrc",
+              "duration": 188.6,
+              "size": 8317370,
+              "hash": "9bc6690a6fa5f91191c13719ddae4aeebc31e801200dcf37c8cac7822fcae524"
+            },
+            {
+              "id": "kishlak-2026-2026-vdps-9",
+              "title": "Аутро",
+              "no": 9,
+              "file": "Music/Кишлак/2026 - ВДПС/09. Аутро.mp3",
+              "lyrics": "MusicText/Аутро.txt",
+              "syncedLyrics": "lrc/Аутро.lrc",
+              "duration": 181.6,
+              "size": 8035136,
+              "hash": "0b712ad7f40223eb9ebce8aeb4d2b2499699497bf95f0769c313b294122b44ed"
+            }
+          ]
+        },
+        {
+          "id": "2026-2026-vy-vse-otbrosy-feat-airtkzw-kishlak",
+          "title": "Вы все отбросы (feat. airtkzw & Кишлак)",
+          "year": 2026,
+          "cover": "Photos/Кишлак/2026 - Вы все отбросы (feat. airtkzw & Кишлак)/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2026-2026-vy-vse-otbrosy-feat-airtkzw-kishlak-1",
+              "title": "Вы все отбросы (feat. airtkzw & Кишлак)",
+              "no": 1,
+              "file": "Music/Кишлак/2026 - Вы все отбросы (feat. airtkzw & Кишлак)/01. Вы все отбросы (feat. airtkzw & Кишлак).mp3",
+              "lyrics": "MusicText/Вы все отбросы (feat. airtkzw & Кишлак).txt",
+              "syncedLyrics": "lrc/Вы все отбросы (feat. airtkzw & Кишлак).lrc",
+              "duration": 173.8,
+              "size": 7138320,
+              "hash": "c2c82d053d6f5ecbb34a7d2a5336ea1f8f349a64beff81e51f212a3c4efd9ceb"
+            }
+          ]
+        },
+        {
+          "id": "2026-2026-kogda-ya-umer",
+          "title": "Когда я умер",
+          "year": 2026,
+          "cover": "Photos/Кишлак/2026 - Когда я умер/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2026-2026-kogda-ya-umer-1",
+              "title": "Когда я умер",
+              "no": 1,
+              "file": "Music/Кишлак/2026 - Когда я умер/01. Когда я умер.mp3",
+              "lyrics": "MusicText/Когда я умер.txt",
+              "syncedLyrics": "lrc/Когда я умер.lrc",
+              "duration": 142.3,
+              "size": 5714052,
+              "hash": "7b734e404a99d440066e3d8f26506e780de6dbaf57815128b1e8e33cea271422"
+            }
+          ]
+        },
+        {
+          "id": "2026-2026-poceluyami",
+          "title": "Поцелуями",
+          "year": 2026,
+          "cover": "Photos/Кишлак/2026 - Поцелуями/cover.jpg",
+          "tracks": [
+            {
+              "id": "kishlak-2026-2026-poceluyami-1",
+              "title": "Поцелуями",
+              "no": 1,
+              "file": "Music/Кишлак/2026 - Поцелуями/01. Поцелуями.mp3",
+              "lyrics": "MusicText/Поцелуями.txt",
+              "syncedLyrics": "lrc/Поцелуями.lrc",
+              "duration": 169.8,
+              "size": 7295024,
+              "hash": "41ddcfe734e5afa1913b429d776c14b9f689d1cf044b6c6d418daafdd157bfc6"
+            }
+          ]
+        }
+      ],
+      "singles": []
+    },
+    {
+      "id": "pisk",
+      "name": "писък",
+      "cover": "Photos/писък/писък - обложка проекта.jpg",
+      "albums": [
+        {
+          "id": "2022-2022-mne-poh-y-na-pisk",
+          "title": "Мне пох#й на писък",
+          "year": 2022,
+          "cover": "Photos/писък/2022 - Мне пох#й на писък/cover.jpg",
+          "tracks": [
+            {
+              "id": "pisk-2022-2022-mne-poh-y-na-pisk-1",
+              "title": "Моды",
+              "no": 1,
+              "file": "Music/писък/2022 - Мне пох#й на писък/01. Моды.mp3",
+              "duration": 150.4,
+              "size": 6939101,
+              "hash": "6ec9f6161c544c72293b5a242c4a370073c163672c1c41017fec04f1168c9904"
+            },
+            {
+              "id": "pisk-2022-2022-mne-poh-y-na-pisk-2",
+              "title": "Тыща",
+              "no": 2,
+              "file": "Music/писък/2022 - Мне пох#й на писък/02. Тыща.mp3",
+              "lyrics": "MusicText/Тыща.txt",
+              "duration": 98.6,
+              "size": 5068411,
+              "hash": "cda2e644aaab4ca0c511518c9e756cc9ce543b24395c8375bb9205d19131e12c"
+            },
+            {
+              "id": "pisk-2022-2022-mne-poh-y-na-pisk-3",
+              "title": "Психоделический",
+              "no": 3,
+              "file": "Music/писък/2022 - Мне пох#й на писък/03. Психоделический.mp3",
+              "duration": 121,
+              "size": 5968584,
+              "hash": "f6a9fd81233437ed8f07d5cebb869b4edaa0b4b109d0b69d39d7ac3e928f3b88"
+            },
+            {
+              "id": "pisk-2022-2022-mne-poh-y-na-pisk-4",
+              "title": "Тринадцать нулей",
+              "no": 4,
+              "file": "Music/писък/2022 - Мне пох#й на писък/04. Тринадцать нулей.mp3",
+              "lyrics": "MusicText/Тринадцать нулей.txt",
+              "duration": 118.5,
+              "size": 5661910,
+              "hash": "ce6890e86368cd342df85aa93d623bdf1bfec501de832685c7a84bbc4d5d7d96"
+            },
+            {
+              "id": "pisk-2022-2022-mne-poh-y-na-pisk-5",
+              "title": "Shriel",
+              "no": 5,
+              "file": "Music/писък/2022 - Мне пох#й на писък/05. Shriel.mp3",
+              "lyrics": "MusicText/Shriel.txt",
+              "duration": 112.9,
+              "size": 5067284,
+              "hash": "dc2e47fa0d524b578dfc35f5a61804686ee0dad318bb6eb07b3b45e6d502f682"
+            }
+          ]
+        },
+        {
+          "id": "2025-2025-muzhchina-ili-zhenschina",
+          "title": "Мужчина или женщина-",
+          "year": 2025,
+          "cover": "Photos/писък/2025 - Мужчина или женщина-/cover.jpg",
+          "tracks": [
+            {
+              "id": "pisk-2025-2025-muzhchina-ili-zhenschina-1",
+              "title": "Мужчина или женщина-",
+              "no": 1,
+              "file": "Music/писък/2025 - Мужчина или женщина-/01. Мужчина или женщина-.mp3",
+              "lyrics": "MusicText/Мужчина или женщина-.txt",
+              "duration": 101,
+              "size": 4335369,
+              "hash": "e7745e5e46e77d508fbcc4c08e0b78f22953be15dca63fdec03ca53d5489095b"
+            }
+          ]
+        },
+        {
+          "id": "2025-2025-nadoelo",
+          "title": "Надоело",
+          "year": 2025,
+          "cover": "Photos/писък/2025 - Надоело/cover.jpg",
+          "tracks": [
+            {
+              "id": "pisk-2025-2025-nadoelo-1",
+              "title": "Надоело",
+              "no": 1,
+              "file": "Music/писък/2025 - Надоело/01. Надоело.mp3",
+              "duration": 53.1,
+              "size": 3205359,
+              "hash": "a24d0880c9aa106afa7f133b184e63b0f2cddc34eb12904f10c241c87dca19a5"
+            }
+          ]
+        },
+        {
+          "id": "2026-2026-dala",
+          "title": "Дала",
+          "year": 2026,
+          "cover": "Photos/писък/2026 - Дала/cover.jpg",
+          "tracks": [
+            {
+              "id": "pisk-2026-2026-dala-1",
+              "title": "Дала",
+              "no": 1,
+              "file": "Music/писък/2026 - Дала/01. Дала.mp3",
+              "duration": 51.1,
+              "size": 2347500,
+              "hash": "29a5e7a6154cdeb16a1a77aee4da12dbe2969eba17ead235ca26892c9bc478b2"
+            }
+          ]
+        },
+        {
+          "id": "2026-2026-mody-hardtekk",
+          "title": "Моды (Hardtekk)",
+          "year": 2026,
+          "cover": "Photos/писък/2026 - Моды (Hardtekk)/cover.jpg",
+          "tracks": [
+            {
+              "id": "pisk-2026-2026-mody-hardtekk-2",
+              "title": "Моды (Hardtekk Slowed)",
+              "no": 2,
+              "file": "Music/писък/2026 - Моды (Hardtekk)/02. Моды (Hardtekk Slowed).mp3",
+              "duration": 114.9,
+              "size": 4689173,
+              "hash": "b2f74559d5d16492f3d09f36fcce63551d5421b3aed7285441ea3084667e9a1e"
+            },
+            {
+              "id": "pisk-2026-2026-mody-hardtekk-3",
+              "title": "Моды (Hardtekk Ultra Slowed)",
+              "no": 3,
+              "file": "Music/писък/2026 - Моды (Hardtekk)/03. Моды (Hardtekk Ultra Slowed).mp3",
+              "duration": 114.9,
+              "size": 4689173,
+              "hash": "b2f74559d5d16492f3d09f36fcce63551d5421b3aed7285441ea3084667e9a1e"
+            }
+          ]
+        },
+        {
+          "id": "2026-2026-nuli",
+          "title": "Нули",
+          "year": 2026,
+          "cover": "Photos/писък/2026 - Нули/cover.jpg",
+          "tracks": [
+            {
+              "id": "pisk-2026-2026-nuli-1",
+              "title": "Нули",
+              "no": 1,
+              "file": "Music/писък/2026 - Нули/01. Нули.mp3",
+              "lyrics": "MusicText/Нули.txt",
+              "duration": 85.2,
+              "size": 3691912,
+              "hash": "360f8bb11b41dff1e895393e4f372b4ffe75ef3ab489172e4ec941c5d07322b2"
+            }
+          ]
+        },
+        {
+          "id": "2026-2026-ya-hochu-u-itsya",
+          "title": "я хочу у-иться",
+          "year": 2026,
+          "cover": "Photos/писък/2026 - я хочу у-иться/cover.jpg",
+          "tracks": [
+            {
+              "id": "pisk-2026-2026-ya-hochu-u-itsya-1",
+              "title": "я хочу у-иться",
+              "no": 1,
+              "file": "Music/писък/2026 - я хочу у-иться/01. я хочу у-иться.mp3",
+              "duration": 128.4,
+              "size": 5350869,
+              "hash": "041fe6c2dbc32e921808864c277ab3c2fcb70048c7a239ac4879d1ad8caa5afe"
+            }
+          ]
+        },
+        {
+          "id": "2026-2026-xd",
+          "title": "xD",
+          "year": 2026,
+          "cover": "Photos/писък/2026 - xD/cover.jpg",
+          "tracks": [
+            {
+              "id": "pisk-2026-2026-xd-1",
+              "title": "xD",
+              "no": 1,
+              "file": "Music/писък/2026 - xD/01. xD.mp3",
+              "duration": 55.2,
+              "size": 2319196,
+              "hash": "d7daf49bb6d67511da574b63f0b8c6b0663ad74d221a2e023eaba761c2da4852"
+            }
+          ]
+        }
+      ],
+      "singles": []
+    },
+    {
+      "id": "rusaloche-urochische",
+      "name": "Русалочье Урочище",
+      "cover": "Photos/Русалочье Урочище/Русалочье Урочище - обложка проекта.jpg",
+      "albums": [],
+      "singles": [
+        {
+          "id": "singly",
+          "title": "Синглы",
+          "cover": "Photos/Русалочье Урочище/Синглы/cover.jpg",
+          "tracks": [
+            {
+              "id": "rusaloche-urochische-singly-1",
+              "title": "Всё забрал (Took everything)",
+              "no": 1,
+              "file": "Music/Русалочье Урочище/Синглы/01. Всё забрал (Took everything).mp3",
+              "lyrics": "MusicText/Всё забрал (Took everything).txt",
+              "duration": 223,
+              "size": 9235461,
+              "hash": "72e4b30f3a770911d4ce3d98e1f58e9baa209d0574d13bbd827d457974d459f3"
+            },
+            {
+              "id": "rusaloche-urochische-singly-2",
+              "title": "Североморск идёт нахуй (Fuck you Severomorsk)",
+              "no": 2,
+              "file": "Music/Русалочье Урочище/Синглы/02. Североморск идёт нахуй (Fuck you Severomorsk).mp3",
+              "lyrics": "MusicText/Североморск идёт нахуй (Fuck you Severomorsk).txt",
+              "syncedLyrics": "lrc/Североморск идёт нахуй (Fuck you Severomorsk).lrc",
+              "duration": 93.4,
+              "size": 4231721,
+              "hash": "ba0d208f4e28ce5923886c105c4aad267f9fed76adb861bd2a43d6ada3b422c5"
+            },
+            {
+              "id": "rusaloche-urochische-singly-3",
+              "title": "Мультики",
+              "no": 3,
+              "file": "Music/Русалочье Урочище/Синглы/03. Мультики.mp3",
+              "duration": 139.1,
+              "size": 5987973,
+              "hash": "41dc3efeadfa82f077c75094b86667d8d6d3050c5ed7372b9264b9a85d58f480"
+            },
+            {
+              "id": "rusaloche-urochische-singly-4",
+              "title": "Зажечь кровать",
+              "no": 4,
+              "file": "Music/Русалочье Урочище/Синглы/04. Зажечь кровать.mp3",
+              "lyrics": "MusicText/Зажечь кровать.txt",
+              "syncedLyrics": "lrc/Зажечь кровать.lrc",
+              "duration": 249.3,
+              "size": 10317243,
+              "hash": "f091509e09160280756d44e30f8021b00e6f44f6e1d5bd38fb17a1d5759cdb97"
+            },
+            {
+              "id": "rusaloche-urochische-singly-5",
+              "title": "Мне не нужна эта новая жизнь",
+              "no": 5,
+              "file": "Music/Русалочье Урочище/Синглы/05. Мне не нужна эта новая жизнь.mp3",
+              "lyrics": "MusicText/Мне не нужна эта новая жизнь.txt",
+              "syncedLyrics": "lrc/Мне не нужна эта новая жизнь.lrc",
+              "duration": 212.4,
+              "size": 9080368,
+              "hash": "34e4ed62ab0718a5a6f91dc7524aecdd40cb5a81ca8f712e612b18426d64acc1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bftv",
+      "name": "BFTV",
+      "cover": "Photos/BFTV/BFTV - обложка проекта.jpg",
+      "albums": [
+        {
+          "id": "2014-2014-stradanie-posledney-zimy-the-suffering-of-the-last-winter",
+          "title": "Страдание последней зимы (The suffering of the last winter)",
+          "year": 2014,
+          "cover": "Photos/BFTV/2014 - Страдание последней зимы (The suffering of the last winter)/cover.jpg",
+          "tracks": [
+            {
+              "id": "bftv-2014-2014-stradanie-posledney-zimy-the-suffering-of-the-last-winter-1",
+              "title": "Личность, лично (Personality, Personally)",
+              "no": 1,
+              "file": "Music/BFTV/2014 - Страдание последней зимы (The suffering of the last winter)/01. Личность, лично (Personality, Personally).mp3",
+              "lyrics": "MusicText/Личность, лично (Personality, Personally).txt",
+              "duration": 112.1,
+              "size": 4610777,
+              "hash": "942033cc22a6cec5ed17b190008b2ac892761f4fd2ae78be4feaa86793751269"
+            },
+            {
+              "id": "bftv-2014-2014-stradanie-posledney-zimy-the-suffering-of-the-last-winter-2",
+              "title": "О наболевшем (About the painful)",
+              "no": 2,
+              "file": "Music/BFTV/2014 - Страдание последней зимы (The suffering of the last winter)/02. О наболевшем (About the painful).mp3",
+              "lyrics": "MusicText/О наболевшем (About the painful).txt",
+              "duration": 186,
+              "size": 7480371,
+              "hash": "e3adcf412dfb5ccd53a6383786405c7e1efbbd58c61b4b92ee3449f8bdb68588"
+            },
+            {
+              "id": "bftv-2014-2014-stradanie-posledney-zimy-the-suffering-of-the-last-winter-3",
+              "title": "Страдания Последней Зимы (SOLW)",
+              "no": 3,
+              "file": "Music/BFTV/2014 - Страдание последней зимы (The suffering of the last winter)/03. Страдания Последней Зимы (SOLW).mp3",
+              "duration": 41.2,
+              "size": 1680408,
+              "hash": "3d090a49631570adabdf20d5d2f0798cf8f083b916b8243c64d647434f798d0b"
+            },
+            {
+              "id": "bftv-2014-2014-stradanie-posledney-zimy-the-suffering-of-the-last-winter-4",
+              "title": "… (An ellipsis)",
+              "no": 4,
+              "file": "Music/BFTV/2014 - Страдание последней зимы (The suffering of the last winter)/04. … (An ellipsis).mp3",
+              "lyrics": "MusicText/… (An ellipsis).txt",
+              "syncedLyrics": "lrc/… (An ellipsis).lrc",
+              "duration": 79,
+              "size": 3242074,
+              "hash": "d1f8a3cbfb22a24da51d4f16ba57b13857c92ba3518b5d5710d8b310a434bce6"
+            }
+          ]
+        },
+        {
+          "id": "2014-2014-acoustic-two",
+          "title": "Acoustic two",
+          "year": 2014,
+          "tracks": [
+            {
+              "id": "bftv-2014-2014-acoustic-two-1",
+              "title": "Новая (New) (Live)",
+              "no": 1,
+              "file": "Music/BFTV/2014 - Acoustic two/01. Новая (New) (Live).mp3",
+              "lyrics": "MusicText/Новая (New) (Live).txt",
+              "duration": 180.7,
+              "size": 7682446,
+              "hash": "3380e40b9b9d9ba9457f78ccc592a9930e647853b68ce81a2b20b73a16e1d21a"
+            }
+          ]
+        },
+        {
+          "id": "2014-2014-bisexual-from-the-village",
+          "title": "Bisexual from the village",
+          "year": 2014,
+          "cover": "Photos/BFTV/2014 - Bisexual from the village/cover.jpg",
+          "tracks": [
+            {
+              "id": "bftv-2014-2014-bisexual-from-the-village-1",
+              "title": "Дух Русской Эмо Школы (Spirit of Russian Emo School)",
+              "no": 1,
+              "file": "Music/BFTV/2014 - Bisexual from the village/01. Дух Русской Эмо Школы (Spirit of Russian Emo School).mp3",
+              "lyrics": "MusicText/Дух Русской Эмо Школы (Spirit of Russian Emo School).txt",
+              "duration": 181.2,
+              "size": 7918066,
+              "hash": "24664a85e5b2411f894c18bc86cb0b634baf7f0de2e2ee66b198598b19479cdc"
+            },
+            {
+              "id": "bftv-2014-2014-bisexual-from-the-village-3",
+              "title": "Убей! (Kill!)",
+              "no": 3,
+              "file": "Music/BFTV/2014 - Bisexual from the village/03. Убей! (Kill!).mp3",
+              "lyrics": "MusicText/Убей! (Kill!).txt",
+              "duration": 51.2,
+              "size": 2471787,
+              "hash": "0a0a8fc10dbf7ca72f21d52ad54d5c8a1131adc7c30ed4bf7b0b646c5516f4d0"
+            },
+            {
+              "id": "bftv-2014-2014-bisexual-from-the-village-5",
+              "title": "30 лет вне цивилизации (30 Years Outside Of Civilization)",
+              "no": 5,
+              "file": "Music/BFTV/2014 - Bisexual from the village/05. 30 лет вне цивилизации (30 Years Outside Of Civilization).mp3",
+              "lyrics": "MusicText/30 лет вне цивилизации (30 Years Outside Of Civilization).txt",
+              "duration": 63,
+              "size": 2899989,
+              "hash": "d819a29e7033dadfc3c9843eb837fb9417c0149769b770fd85d6644a81d3cf7a"
+            },
+            {
+              "id": "bftv-2014-2014-bisexual-from-the-village-6",
+              "title": "straight edge",
+              "no": 6,
+              "file": "Music/BFTV/2014 - Bisexual from the village/06. straight edge.mp3",
+              "lyrics": "MusicText/straight edge.txt",
+              "duration": 169,
+              "size": 6794059,
+              "hash": "4cfd34bc57d389bf219de248bdb956adcc1d2df33a0d452ec4a4c5b88635f7ab"
+            }
+          ]
+        }
+      ],
+      "singles": [
+        {
+          "id": "singly",
+          "title": "Синглы",
+          "tracks": [
+            {
+              "id": "bftv-singly-1",
+              "title": "Отражение (Cover) (Reflection)",
+              "no": 1,
+              "file": "Music/BFTV/Синглы/01. Отражение (Cover) (Reflection).mp3",
+              "lyrics": "MusicText/Отражение (Cover) (Reflection).txt",
+              "duration": 162.9,
+              "size": 6832457,
+              "hash": "327f54cdde2347e36ed33ffe9e43517f31ae85acae138519b6684e6a9ee10e12"
+            },
+            {
+              "id": "bftv-singly-2",
+              "title": "Под твоим окном (Under your window)",
+              "no": 2,
+              "file": "Music/BFTV/Синглы/02. Под твоим окном (Under your window).mp3",
+              "lyrics": "MusicText/Под твоим окном (Under your window).txt",
+              "duration": 178.7,
+              "size": 7675802,
+              "hash": "a523eb10010926ac3c422da12e980923507eb0e5ca0a647bcf417b1424d9b0fd"
+            },
+            {
+              "id": "bftv-singly-3",
+              "title": "Cover",
+              "no": 3,
+              "file": "Music/BFTV/Синглы/03. Cover.mp3",
+              "lyrics": "MusicText/Cover.txt",
+              "duration": 192.3,
+              "size": 7861269,
+              "hash": "b5365097e969b5743d91b9ba7d7b6d674f362d6e452fdee48f9f8a20d104f24c"
+            },
+            {
+              "id": "bftv-singly-4",
+              "title": "Аниме еблан (Anime asshole)",
+              "no": 4,
+              "file": "Music/BFTV/Синглы/04. Аниме еблан (Anime asshole).mp3",
+              "lyrics": "MusicText/Аниме еблан (Anime asshole).txt",
+              "syncedLyrics": "lrc/Аниме еблан (Anime asshole).lrc",
+              "duration": 47,
+              "size": 1914397,
+              "hash": "b1489129d223128742f106d48156a8534c03d48459acdcadffeb88c01f20800c"
+            },
+            {
+              "id": "bftv-singly-5",
+              "title": "Мы сорвали и выбросили все цветы (We picked and threw away all the flowers)",
+              "no": 5,
+              "file": "Music/BFTV/Синглы/05. Мы сорвали и выбросили все цветы (We picked and threw away all the flowers).mp3",
+              "lyrics": "MusicText/Мы сорвали и выбросили все цветы (We picked and threw away all the flowers).txt",
+              "duration": 136.8,
+              "size": 6151054,
+              "hash": "336ea46926752c70b50319af35194b3d96c448980d2a277607cd7a4400eb3818"
+            },
+            {
+              "id": "bftv-singly-6",
+              "title": "Немного о себе (ALAY)",
+              "no": 6,
+              "file": "Music/BFTV/Синглы/06. Немного о себе (ALAY).mp3",
+              "lyrics": "MusicText/Немного о себе (ALAY).txt",
+              "duration": 71.9,
+              "size": 2909149,
+              "hash": "6e7fd5c2528013d633356f1ae3c6afd57955228eedbf17674b780a4561e0d868"
+            },
+            {
+              "id": "bftv-singly-7",
+              "title": "Я бы дарил тебе (IWGY)",
+              "no": 7,
+              "file": "Music/BFTV/Синглы/07. Я бы дарил тебе (IWGY).mp3",
+              "lyrics": "MusicText/Я бы дарил тебе (IWGY).txt",
+              "duration": 81.6,
+              "size": 3847244,
+              "hash": "b7c9e9cfb9379d54f147a50c6bd6c06159c79814e9af0ee53fbb3072071a8401"
+            },
+            {
+              "id": "bftv-singly-8",
+              "title": "Быдло люд (Cattle People)",
+              "no": 8,
+              "file": "Music/BFTV/Синглы/08. Быдло люд (Cattle People).mp3",
+              "lyrics": "MusicText/Быдло люд (Cattle People).txt",
+              "duration": 105.8,
+              "size": 4264366,
+              "hash": "3201bfa830c018e61bcc9cc9e8c28666d774cae21d590438c47c6a4e91684208"
+            },
+            {
+              "id": "bftv-singly-9",
+              "title": "Мой милый эмо-бой (My sweet emo boy)",
+              "no": 9,
+              "file": "Music/BFTV/Синглы/09. Мой милый эмо-бой (My sweet emo boy).mp3",
+              "lyrics": "MusicText/Мой милый эмо-бой (My sweet emo boy).txt",
+              "duration": 221.3,
+              "size": 9039715,
+              "hash": "a5beefb553f5b39aba375ebfcce44f122a8ab7ff35080cca01906c0b9fa8ee99"
+            },
+            {
+              "id": "bftv-singly-10",
+              "title": "Все мои песни про хуй",
+              "no": 10,
+              "file": "Music/BFTV/Синглы/10. Все мои песни про хуй.mp3",
+              "lyrics": "MusicText/Все мои песни про хуй.txt",
+              "duration": 98,
+              "size": 3950861,
+              "hash": "06267188dfc2224515c18f1185ef55ee5549573a31d6f705b748cfffc9e936b8"
+            },
+            {
+              "id": "bftv-singly-11",
+              "title": "Нами (Us)",
+              "no": 11,
+              "file": "Music/BFTV/Синглы/11. Нами (Us).mp3",
+              "lyrics": "MusicText/Нами (Us).txt",
+              "duration": 245.1,
+              "size": 10185497,
+              "hash": "deb8af1b3dfabb10117001e1e4936d66f2290511c446b22290b63984b9c20868"
+            },
+            {
+              "id": "bftv-singly-12",
+              "title": "Лесбиянка (Lesbian)",
+              "no": 12,
+              "file": "Music/BFTV/Синглы/12. Лесбиянка (Lesbian).mp3",
+              "lyrics": "MusicText/Лесбиянка (Lesbian).txt",
+              "duration": 221.2,
+              "size": 9044108,
+              "hash": "9e796bc5ac4fb6392627785fbeb91c572e7c4f8ceee38d8db523a425c2bb4975"
+            },
+            {
+              "id": "bftv-singly-13",
+              "title": "Армия (Army)",
+              "no": 13,
+              "file": "Music/BFTV/Синглы/13. Армия (Army).mp3",
+              "lyrics": "MusicText/Армия (Army).txt",
+              "duration": 82.1,
+              "size": 3796548,
+              "hash": "813fe7090f9101d55b9a65ac54ba920642183afcd33166cb3892b7d245477198"
+            },
+            {
+              "id": "bftv-singly-14",
+              "title": "Беспомощность (Helplessness)",
+              "no": 14,
+              "file": "Music/BFTV/Синглы/14. Беспомощность (Helplessness).mp3",
+              "lyrics": "MusicText/Беспомощность (Helplessness).txt",
+              "duration": 129.6,
+              "size": 5216284,
+              "hash": "a708c33f2bf452312115d3abb4f61e24862559f1824295f98eebf5020fd59729"
+            },
+            {
+              "id": "bftv-singly-16",
+              "title": "Генитальный герпес (Genital Herpes)",
+              "no": 16,
+              "file": "Music/BFTV/Синглы/16. Генитальный герпес (Genital Herpes).mp3",
+              "lyrics": "MusicText/Генитальный герпес (Genital Herpes).txt",
+              "duration": 153.1,
+              "size": 3308342,
+              "hash": "3050f431a857e9ccea41d31bb878cfef8bb4c4e97a9206317a1b0dd241723b15"
+            },
+            {
+              "id": "bftv-singly-17",
+              "title": "Город мёртвых идей (TCODI)",
+              "no": 17,
+              "file": "Music/BFTV/Синглы/17. Город мёртвых идей (TCODI).mp3",
+              "lyrics": "MusicText/Город мёртвых идей (TCODI).txt",
+              "duration": 121.8,
+              "size": 4926057,
+              "hash": "1dc4060173d764a8ba75f14fffc907fff61f75212e8c0ba9eb64a98623100375"
+            },
+            {
+              "id": "bftv-singly-18",
+              "title": "Дура (Fool)",
+              "no": 18,
+              "file": "Music/BFTV/Синглы/18. Дура (Fool).mp3",
+              "lyrics": "MusicText/Дура (Fool).txt",
+              "duration": 184.3,
+              "size": 7404469,
+              "hash": "d4e6613841d801f9f14ca0effdebef1587bddd377d683d5d3b062a280eff9f55"
+            },
+            {
+              "id": "bftv-singly-19",
+              "title": "Дура (Fool) (Alternative version)",
+              "no": 19,
+              "file": "Music/BFTV/Синглы/19. Дура (Fool) (Alternative version).mp3",
+              "lyrics": "MusicText/Дура (Fool) (Alternative version).txt",
+              "duration": 219.2,
+              "size": 9145681,
+              "hash": "fa1115776a6e01089e128d1c20a20269cb2a7ead0e4972316db0505f1e2e829a"
+            },
+            {
+              "id": "bftv-singly-20",
+              "title": "Лох (панковская) (Sucker pankovskaya)",
+              "no": 20,
+              "file": "Music/BFTV/Синглы/20. Лох (панковская) (Sucker pankovskaya).mp3",
+              "lyrics": "MusicText/Лох (панковская) (Sucker pankovskaya).txt",
+              "duration": 90.7,
+              "size": 3998926,
+              "hash": "66499b9e57e32cf4c109edc5fe565fd6073b339cdd051662706afe20c2b52f6e"
+            },
+            {
+              "id": "bftv-singly-21",
+              "title": "Мужская любовь (Male Love)",
+              "no": 21,
+              "file": "Music/BFTV/Синглы/21. Мужская любовь (Male Love).mp3",
+              "lyrics": "MusicText/Мужская любовь (Male Love).txt",
+              "duration": 148.2,
+              "size": 6399696,
+              "hash": "f12000da418df943554761a52764b4afec13161c9987a06aca6e932c4cbf7f6a"
+            },
+            {
+              "id": "bftv-singly-22",
+              "title": "Настоящие чувства (Real Feelings) (Cover)",
+              "no": 22,
+              "file": "Music/BFTV/Синглы/22. Настоящие чувства (Real Feelings) (Cover).mp3",
+              "lyrics": "MusicText/Настоящие чувства (Real Feelings) (Cover).txt",
+              "duration": 99.1,
+              "size": 4331662,
+              "hash": "eb18a8d90184e7fcfcf263434270f96e9fd2e86df47ac968d05b48f1e9a7c721"
+            },
+            {
+              "id": "bftv-singly-23",
+              "title": "Не стихи (Not poetry)",
+              "no": 23,
+              "file": "Music/BFTV/Синглы/23. Не стихи (Not poetry).mp3",
+              "lyrics": "MusicText/Не стихи (Not poetry).txt",
+              "duration": 145,
+              "size": 5831680,
+              "hash": "2b1935f3eda133d60920a39f9649bcb636a36566a8757734dba052d202b844af"
+            },
+            {
+              "id": "bftv-singly-24",
+              "title": "Песня про батю (Song about dad)",
+              "no": 24,
+              "file": "Music/BFTV/Синглы/24. Песня про батю (Song about dad).mp3",
+              "lyrics": "MusicText/Песня про батю (Song about dad).txt",
+              "duration": 78.3,
+              "size": 3590693,
+              "hash": "9d6c320af0ec5a71c5c51d0ff840f7ec9ba095d671056f74083328f2d218c49b"
+            },
+            {
+              "id": "bftv-singly-25",
+              "title": "Я ушёл гулять что это значит- (IWFWWDTM-)",
+              "no": 25,
+              "file": "Music/BFTV/Синглы/25. Я ушёл гулять что это значит- (IWFWWDTM-).mp3",
+              "lyrics": "MusicText/Я ушёл гулять что это значит- (IWFWWDTM-).txt",
+              "duration": 128.8,
+              "size": 5378219,
+              "hash": "cb49f1db0a63a42415367d640ac5d880a64a50663476d9719b1bacfe0bbe26a4"
+            },
+            {
+              "id": "bftv-singly-26",
+              "title": "Мой дед - ДНР, а я анархист (MGIDPRAIA)",
+              "no": 26,
+              "file": "Music/BFTV/Синглы/26. Мой дед - ДНР, а я анархист (MGIDPRAIA).mp3",
+              "lyrics": "MusicText/Мой дед - ДНР, а я анархист (MGIDPRAIA).txt",
+              "duration": 121.1,
+              "size": 5352739,
+              "hash": "5aea356aae155aa435987e574258ef716c237cc8dc7e90b05d7c47c18c1e7049"
+            },
+            {
+              "id": "bftv-singly-27",
+              "title": "быдлотёлкиизшараги (RCFC)",
+              "no": 27,
+              "file": "Music/BFTV/Синглы/27. быдлотёлкиизшараги (RCFC).mp3",
+              "lyrics": "MusicText/быдлотёлкиизшараги (RCFC).txt",
+              "duration": 168.7,
+              "size": 6780519,
+              "hash": "a787e9aa37edeb6f8ab93bbdba0e3858f8d8f6d7f75d5a608dceb21f789666c7"
+            },
+            {
+              "id": "bftv-singly-28",
+              "title": "Ради тебя (For You)",
+              "no": 28,
+              "file": "Music/BFTV/Синглы/28. Ради тебя (For You).mp3",
+              "lyrics": "MusicText/Ради тебя (For You).txt",
+              "duration": 126.5,
+              "size": 5417669,
+              "hash": "8934c3df06c7dc0fd8230667f8994a00c8bf7f62111cebd75e80bd61817fce1f"
+            },
+            {
+              "id": "bftv-singly-29",
+              "title": "Я НЕНАВИЖУ СЕБЯ СУКА Я ХОЧУ УМЕРЕТЬ ПАДЛА (YNSSYHUP)",
+              "no": 29,
+              "file": "Music/BFTV/Синглы/29. Я НЕНАВИЖУ СЕБЯ СУКА Я ХОЧУ УМЕРЕТЬ ПАДЛА (YNSSYHUP).mp3",
+              "lyrics": "MusicText/Я НЕНАВИЖУ СЕБЯ СУКА Я ХОЧУ УМЕРЕТЬ ПАДЛА (YNSSYHUP).txt",
+              "duration": 83.4,
+              "size": 3368991,
+              "hash": "084e36797f1eb50588528bd2e87236248cfe0c5276d3ad1b59cd72b97c132286"
+            },
+            {
+              "id": "bftv-singly-30",
+              "title": "Мне давно уже насрать (MDUN)",
+              "no": 30,
+              "file": "Music/BFTV/Синглы/30. Мне давно уже насрать (MDUN).mp3",
+              "lyrics": "MusicText/Мне давно уже насрать (MDUN).txt",
+              "duration": 62.8,
+              "size": 2546614,
+              "hash": "53730d81c8dcb8612d1a12be2050f60cd2e0844ae9b4df24ba99fe3aedc2ae9f"
+            },
+            {
+              "id": "bftv-singly-31",
+              "title": "Вконтакте (Vkontakte)",
+              "no": 31,
+              "file": "Music/BFTV/Синглы/31. Вконтакте (Vkontakte).mp3",
+              "lyrics": "MusicText/Вконтакте (Vkontakte).txt",
+              "duration": 60.4,
+              "size": 2451466,
+              "hash": "d0e48fe411c68265a64e88daa61f68899086812a00f2a090b29554192e1862f3"
+            },
+            {
+              "id": "bftv-singly-32",
+              "title": "Плохие люди (Bad People)",
+              "no": 32,
+              "file": "Music/BFTV/Синглы/32. Плохие люди (Bad People).mp3",
+              "lyrics": "MusicText/Плохие люди (Bad People).txt",
+              "duration": 225.6,
+              "size": 9852253,
+              "hash": "5dee33dd5a55726244574dde45862de6fd309a9e69ae7f4fd67bcd5fbf7e82ed"
+            },
+            {
+              "id": "bftv-singly-33",
+              "title": "Пробивая нервные окончания своей жалости (PNOSZ)",
+              "no": 33,
+              "file": "Music/BFTV/Синглы/33. Пробивая нервные окончания своей жалости (PNOSZ).mp3",
+              "lyrics": "MusicText/Пробивая нервные окончания своей жалости (PNOSZ).txt",
+              "duration": 140.8,
+              "size": 5702776,
+              "hash": "17c81ea3a9612f324e86274f507ee497edb16ea52f0cbc5e3863d92ab435ac1b"
+            },
+            {
+              "id": "bftv-singly-34",
+              "title": "Мир двоих не понять миллионам (The World of Two Can't Be Understood By Millions)",
+              "no": 34,
+              "file": "Music/BFTV/Синглы/34. Мир двоих не понять миллионам (The World of Two Can't Be Understood By Millions).mp3",
+              "lyrics": "MusicText/Мир двоих не понять миллионам (The World of Two Can't Be Understood By Millions).txt",
+              "duration": 219,
+              "size": 9160366,
+              "hash": "f02173c59d718731d9e76f0ca752fdb085d4423bc0ecf315a4567351b92082c0"
+            },
+            {
+              "id": "bftv-singly-35",
+              "title": "Эмо из 2011 (Emo From 2011)",
+              "no": 35,
+              "file": "Music/BFTV/Синглы/35. Эмо из 2011 (Emo From 2011).mp3",
+              "lyrics": "MusicText/Эмо из 2011 (Emo From 2011).txt",
+              "duration": 116,
+              "size": 4672928,
+              "hash": "3f762bebb0594b62910f7c85b8b646bb19bbb18a4ddccd1a5a7b460273bd9e03"
+            },
+            {
+              "id": "bftv-singly-36",
+              "title": "Быдло (Чёрная Дыра) (Rednecks)",
+              "no": 36,
+              "file": "Music/BFTV/Синглы/36. Быдло (Чёрная Дыра) (Rednecks).mp3",
+              "lyrics": "MusicText/Быдло (Чёрная Дыра) (Rednecks).txt",
+              "duration": 113.3,
+              "size": 5088220,
+              "hash": "96c05f40ebfb1d0265d742e28dbf6cb903b57a8a25b691462528fe3f529eb3c8"
+            },
+            {
+              "id": "bftv-singly-37",
+              "title": "История несчастной любви (SOUL)",
+              "no": 37,
+              "file": "Music/BFTV/Синглы/37. История несчастной любви (SOUL).mp3",
+              "lyrics": "MusicText/История несчастной любви (SOUL).txt",
+              "duration": 135.1,
+              "size": 5712931,
+              "hash": "b37ae733f4e826818810d9be66c7ad319c48f7571dee00184d6de8eca106b0ad"
+            },
+            {
+              "id": "bftv-singly-38",
+              "title": "Не отпускай (Don't Let Go)",
+              "no": 38,
+              "file": "Music/BFTV/Синглы/38. Не отпускай (Don't Let Go).mp3",
+              "lyrics": "MusicText/Не отпускай (Don't Let Go).txt",
+              "duration": 137.6,
+              "size": 5938479,
+              "hash": "36a7f18498f3405ff6690d707297ee3ccfe76cdc6385d1ce3647959983337a4b"
+            },
+            {
+              "id": "bftv-singly-39",
+              "title": "Во имя Иисуса Христа (In the name of Jesus Christ)",
+              "no": 39,
+              "file": "Music/BFTV/Синглы/39. Во имя Иисуса Христа (In the name of Jesus Christ).mp3",
+              "lyrics": "MusicText/Во имя Иисуса Христа (In the name of Jesus Christ).txt",
+              "duration": 25.3,
+              "size": 1427440,
+              "hash": "b70183ed9d52da9c37727f528e7463a04f362a8c77b34825bb220566930c75af"
+            },
+            {
+              "id": "bftv-singly-40",
+              "title": "Девушка моей мечты (GOMD)",
+              "no": 40,
+              "file": "Music/BFTV/Синглы/40. Девушка моей мечты (GOMD).mp3",
+              "lyrics": "MusicText/Девушка моей мечты (GOMD).txt",
+              "duration": 144.7,
+              "size": 5985471,
+              "hash": "13127cbd6247582c8743a6e774c7140ca042102b9b0ba630882190c65d488acd"
+            },
+            {
+              "id": "bftv-singly-41",
+              "title": "Знаешь кто мой лучший друг- (DYKWMBFI-)",
+              "no": 41,
+              "file": "Music/BFTV/Синглы/41. Знаешь кто мой лучший друг- (DYKWMBFI-).mp3",
+              "lyrics": "MusicText/Знаешь кто мой лучший друг- (DYKWMBFI-).txt",
+              "duration": 110,
+              "size": 4433712,
+              "hash": "ac407a6a2bc7035c0adff4da58b200618b83fc2880ac2ae9bedfb498070a971b"
+            },
+            {
+              "id": "bftv-singly-42",
+              "title": "Субкультура (Subculture)",
+              "no": 42,
+              "file": "Music/BFTV/Синглы/42. Субкультура (Subculture).mp3",
+              "lyrics": "MusicText/Субкультура (Subculture).txt",
+              "duration": 119.6,
+              "size": 5106431,
+              "hash": "95bf8106c35b10d29e0c0cafc37c26aea2c43dc17647e7b799f1d35652333a30"
+            },
+            {
+              "id": "bftv-singly-43",
+              "title": "Я гей (I'm gay)",
+              "no": 43,
+              "file": "Music/BFTV/Синглы/43. Я гей (I'm gay).mp3",
+              "lyrics": "MusicText/Я гей (I'm gay).txt",
+              "duration": 86.8,
+              "size": 3504700,
+              "hash": "e09aa2b076c1024f133eb5f852a30be8df1dcda4ea8393798ebf91d33262bb45"
+            },
+            {
+              "id": "bftv-singly-44",
+              "title": "Мама, ты родила панка (MTRP)",
+              "no": 44,
+              "file": "Music/BFTV/Синглы/44. Мама, ты родила панка (MTRP).mp3",
+              "lyrics": "MusicText/Мама, ты родила панка (MTRP).txt",
+              "duration": 48,
+              "size": 1952051,
+              "hash": "c24180c270f1a9490d6142a9d14a3730165a799649259be23fdee5ebcbfa36ea"
+            },
+            {
+              "id": "bftv-singly-45",
+              "title": "Бродяга (Tramp)",
+              "no": 45,
+              "file": "Music/BFTV/Синглы/45. Бродяга (Tramp).mp3",
+              "lyrics": "MusicText/Бродяга (Tramp).txt",
+              "duration": 108,
+              "size": 4354220,
+              "hash": "a852d97dc542d5148be179325fac727716461f90fa71934371aa8a54e01bff45"
+            },
+            {
+              "id": "bftv-singly-46",
+              "title": "Подарок (Present)",
+              "no": 46,
+              "file": "Music/BFTV/Синглы/46. Подарок (Present).mp3",
+              "lyrics": "MusicText/Подарок (Present).txt",
+              "duration": 124.7,
+              "size": 5058120,
+              "hash": "fd7f3d26723094707f1a8ca8fd07d21b117038f6fa1090edefd6e7f72663df04"
+            },
+            {
+              "id": "bftv-singly-48",
+              "title": "Под дезоморфином (Under Desomorphine)",
+              "no": 48,
+              "file": "Music/BFTV/Синглы/48. Под дезоморфином (Under Desomorphine).mp3",
+              "lyrics": "MusicText/Под дезоморфином (Under Desomorphine).txt",
+              "syncedLyrics": "lrc/Под дезоморфином (Under Desomorphine).lrc",
+              "duration": 79.3,
+              "size": 3206933,
+              "hash": "f972567beec77dd7d4e950ac9ebff5df88a2f7787b5d80cb17860673d71ca69a"
+            },
+            {
+              "id": "bftv-singly-49",
+              "title": "Душевная импровизация (Soulful improvisation)",
+              "no": 49,
+              "file": "Music/BFTV/Синглы/49. Душевная импровизация (Soulful improvisation).mp3",
+              "lyrics": "MusicText/Душевная импровизация (Soulful improvisation).txt",
+              "duration": 124.5,
+              "size": 5013612,
+              "hash": "7df8d7b92f21bc0c381956a546f99ca18d6ff75e945e697c063a31c6bbaba6d8"
+            },
+            {
+              "id": "bftv-singly-50",
+              "title": "nista ( ništa )",
+              "no": 50,
+              "file": "Music/BFTV/Синглы/50. nista ( ništa ).mp3",
+              "lyrics": "MusicText/nista ( ništa ).txt",
+              "duration": 150.8,
+              "size": 6064705,
+              "hash": "a3cfffebf3b747bfb9b3edcae6830f335414aa69526e2f2b4cfcecd22bd2d013"
+            },
+            {
+              "id": "bftv-singly-51",
+              "title": "ТНН (Сover ЛП)",
+              "no": 51,
+              "file": "Music/BFTV/Синглы/51. ТНН (Сover ЛП).mp3",
+              "lyrics": "MusicText/ТНН (Сover ЛП).txt",
+              "duration": 68.9,
+              "size": 3285669,
+              "hash": "de0953af417f272732960d575f8dd8689b424aedec496761d53203320c3bbe68"
+            },
+            {
+              "id": "bftv-singly-52",
+              "title": "Душанбе (Dushanbe)",
+              "no": 52,
+              "file": "Music/BFTV/Синглы/52. Душанбе (Dushanbe).mp3",
+              "lyrics": "MusicText/Душанбе (Dushanbe).txt",
+              "duration": 94,
+              "size": 3791547,
+              "hash": "05d6e97ac802462f4ec3fc4b839e4877e81d2f770d68e756e9ed4e80c1a34358"
+            },
+            {
+              "id": "bftv-singly-53",
+              "title": "51 регион (51 region)",
+              "no": 53,
+              "file": "Music/BFTV/Синглы/53. 51 регион (51 region).mp3",
+              "lyrics": "MusicText/51 регион (51 region).txt",
+              "duration": 142.3,
+              "size": 6666693,
+              "hash": "669878381c2c59b7c6462473b0eca29741ae2b86fa4cba1e38ca530b92eb6b69"
+            },
+            {
+              "id": "bftv-singly-54",
+              "title": "Подружка (girlfriend)",
+              "no": 54,
+              "file": "Music/BFTV/Синглы/54. Подружка (girlfriend).mp3",
+              "lyrics": "MusicText/Подружка (girlfriend).txt",
+              "duration": 185.2,
+              "size": 7448130,
+              "hash": "96ce894b1643a66a88e181f5d3e501426c0bea76bf401e39f0cf0b15e79afef6"
+            },
+            {
+              "id": "bftv-singly-55",
+              "title": "-1",
+              "no": 55,
+              "file": "Music/BFTV/Синглы/55. -1.mp3",
+              "lyrics": "MusicText/-1.txt",
+              "duration": 261.7,
+              "size": 10540615,
+              "hash": "e5edd5f4d60a88bf2d43f06200a246495d22658dbe009029ed2886c67cf05dc7"
+            },
+            {
+              "id": "bftv-singly-56",
+              "title": "Октябрь (October)",
+              "no": 56,
+              "file": "Music/BFTV/Синглы/56. Октябрь (October).mp3",
+              "lyrics": "MusicText/Октябрь (October).txt",
+              "duration": 236.1,
+              "size": 9592466,
+              "hash": "a2ae6e5b24e2511b03cfb0f08ea80e827cefacba231429f2ed5575ad287d7d0a"
+            },
+            {
+              "id": "bftv-singly-57",
+              "title": "не момот (ne momot)",
+              "no": 57,
+              "file": "Music/BFTV/Синглы/57. не момот (ne momot).mp3",
+              "lyrics": "MusicText/не момот (ne momot).txt",
+              "duration": 87.1,
+              "size": 3548921,
+              "hash": "3dea5e9ea0dd14542a984217eeafe66ebde2cd0f3568566438555eccbf069447"
+            },
+            {
+              "id": "bftv-singly-58",
+              "title": "безымянная (no name)",
+              "no": 58,
+              "file": "Music/BFTV/Синглы/58. безымянная (no name).mp3",
+              "lyrics": "MusicText/безымянная (no name).txt",
+              "duration": 78.9,
+              "size": 3597783,
+              "hash": "37fa6cbeb35c8f6af5f09782e84d5d1f02088db0f5a1de03001f194d7835b576"
+            },
+            {
+              "id": "bftv-singly-59",
+              "title": "Плачет осень и я (auntumn crying and me)",
+              "no": 59,
+              "file": "Music/BFTV/Синглы/59. Плачет осень и я (auntumn crying and me).mp3",
+              "lyrics": "MusicText/Плачет осень и я (auntumn crying and me).txt",
+              "duration": 165.7,
+              "size": 6874472,
+              "hash": "7f8f1865225682148933f9a5dd1febc840db6ef93003123c330551190b895cc9"
+            },
+            {
+              "id": "bftv-singly-60",
+              "title": "No war",
+              "no": 60,
+              "file": "Music/BFTV/Синглы/60. No war.mp3",
+              "lyrics": "MusicText/No war.txt",
+              "duration": 95.6,
+              "size": 3858920,
+              "hash": "d026c2f017b51cf9ea0e5541f1a6eba68c6380d9c4d369222d4ae474433141a6"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# системный мусор
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# файлы больше лимита GitHub (100 МБ)
+Music/BFTV/Синглы/47. Ты плачешь (Are you crying).mp3
