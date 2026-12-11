@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T14:58:42.689Z",
+  "updatedAt": "2026-12-11T16:05:03.610Z",
   "projects": [
     {
       "id": "apfs",
@@ -12,6 +12,7 @@
           "title": "Движение",
           "year": 2021,
           "cover": "Photos/АПФС/2021 - Движение/cover.jpg",
+          "kind": "album",
           "tracks": [
             {
               "id": "apfs-2021-2021-dvizhenie-1",
@@ -229,6 +230,7 @@
           "title": "Кругосветка в рамках черепной коробки",
           "year": 2021,
           "cover": "Photos/АПФС/2021 - Кругосветка в рамках черепной коробки/cover.jpg",
+          "kind": "ep",
           "tracks": [
             {
               "id": "apfs-2021-2021-krugosvetka-v-ramkah-cherepnoy-korobki-1",
@@ -292,6 +294,7 @@
           "title": "Лайтово",
           "year": 2021,
           "cover": "Photos/АПФС/2021 - Лайтово/cover.jpg",
+          "kind": "ep",
           "tracks": [
             {
               "id": "apfs-2021-2021-laytovo-1",
@@ -344,6 +347,7 @@
           "title": "Не забирай меня домой",
           "year": 2021,
           "cover": "Photos/АПФС/2021 - Не забирай меня домой/cover.jpg",
+          "kind": "album",
           "tracks": [
             {
               "id": "apfs-2021-2021-ne-zabiray-menya-domoy-1",
@@ -550,6 +554,7 @@
           "title": "Опианариум",
           "year": 2021,
           "cover": "Photos/АПФС/2021 - Опианариум/cover.jpg",
+          "kind": "album",
           "tracks": [
             {
               "id": "apfs-2021-2021-opianarium-1",
@@ -833,6 +838,7 @@
           "title": "Собачий вальс",
           "year": 2021,
           "cover": "Photos/АПФС/2021 - Собачий вальс/cover.jpg",
+          "kind": "album",
           "tracks": [
             {
               "id": "apfs-2021-2021-sobachiy-vals-1",
@@ -929,6 +935,7 @@
           "title": "Порно",
           "year": 2025,
           "cover": "Photos/АПФС/2025 - Порно/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "apfs-2025-2025-porno-1",
@@ -948,6 +955,7 @@
           "title": "Диссоциальное расстройство",
           "year": 2026,
           "cover": "Photos/АПФС/2026 - Диссоциальное расстройство/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "apfs-2026-2026-dissocialnoe-rasstroystvo-1",
@@ -967,6 +975,7 @@
           "title": "собачий вальс (feat. Автостопом по фазе сна)",
           "year": 2026,
           "cover": "Photos/АПФС/2026 - собачий вальс (feat. Автостопом по фазе сна)/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "apfs-2026-2026-sobachiy-vals-feat-avtostopom-po-faze-sna-1",
@@ -994,6 +1003,7 @@
           "title": "11-11",
           "year": 2020,
           "cover": "Photos/Кишлак/2020 - 11-11/cover.jpg",
+          "kind": "album",
           "tracks": [
             {
               "id": "kishlak-2020-2020-11-11-1",
@@ -1121,6 +1131,7 @@
           "title": "ВЫДУМАННЫЙ ДРУГ",
           "year": 2021,
           "cover": "Photos/Кишлак/2021 - ВЫДУМАННЫЙ ДРУГ/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2021-2021-vydumannyy-drug-1",
@@ -1140,6 +1151,7 @@
           "title": "Лучше",
           "year": 2021,
           "cover": "Photos/Кишлак/2021 - Лучше/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2021-2021-luchshe-1",
@@ -1159,6 +1171,7 @@
           "title": "Марсиане",
           "year": 2021,
           "cover": "Photos/Кишлак/2021 - Марсиане/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2021-2021-marsiane-1",
@@ -1178,6 +1191,7 @@
           "title": "Сборник хуйни и картинки",
           "year": 2021,
           "cover": "Photos/Кишлак/2021 - Сборник хуйни и картинки/cover.jpg",
+          "kind": "album",
           "tracks": [
             {
               "id": "kishlak-2021-2021-sbornik-huyni-i-kartinki-1",
@@ -1329,6 +1343,7 @@
           "title": "Я уёбываю в джаз",
           "year": 2021,
           "cover": "Photos/Кишлак/2021 - Я уёбываю в джаз/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2021-2021-ya-uebyvayu-v-dzhaz-1",
@@ -1348,6 +1363,7 @@
           "title": "lava",
           "year": 2021,
           "cover": "Photos/Кишлак/2021 - lava/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2021-2021-lava-1",
@@ -1367,6 +1383,7 @@
           "title": "ДВИНУЛСЯ НА ТЕБЕ",
           "year": 2022,
           "cover": "Photos/Кишлак/2022 - ДВИНУЛСЯ НА ТЕБЕ/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2022-2022-dvinulsya-na-tebe-1",
@@ -1386,6 +1403,7 @@
           "title": "ЗПСН",
           "year": 2022,
           "cover": "Photos/Кишлак/2022 - ЗПСН/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2022-2022-zpsn-1",
@@ -1405,6 +1423,7 @@
           "title": "Музыка",
           "year": 2022,
           "cover": "Photos/Кишлак/2022 - Музыка/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2022-2022-muzyka-1",
@@ -1424,6 +1443,7 @@
           "title": "Пацанский эмо-рэп",
           "year": 2022,
           "cover": "Photos/Кишлак/2022 - Пацанский эмо-рэп/cover.jpg",
+          "kind": "ep",
           "tracks": [
             {
               "id": "kishlak-2022-2022-pacanskiy-emo-rep-1",
@@ -1476,6 +1496,7 @@
           "title": "Эскапист",
           "year": 2022,
           "cover": "Photos/Кишлак/2022 - Эскапист/cover.jpg",
+          "kind": "album",
           "tracks": [
             {
               "id": "kishlak-2022-2022-eskapist-1",
@@ -1627,6 +1648,7 @@
           "title": "Апноэ",
           "year": 2023,
           "cover": "Photos/Кишлак/2023 - Апноэ/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2023-2023-apnoe-1",
@@ -1646,6 +1668,7 @@
           "title": "Болею тобой",
           "year": 2023,
           "cover": "Photos/Кишлак/2023 - Болею тобой/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2023-2023-boleyu-toboy-1",
@@ -1665,6 +1688,7 @@
           "title": "Марина Обойкина",
           "year": 2023,
           "cover": "Photos/Кишлак/2023 - Марина Обойкина/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2023-2023-marina-oboykina-1",
@@ -1684,6 +1708,7 @@
           "title": "Скорость света",
           "year": 2023,
           "cover": "Photos/Кишлак/2023 - Скорость света/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2023-2023-skorost-sveta-1",
@@ -1703,6 +1728,7 @@
           "title": "СХИК2",
           "year": 2023,
           "cover": "Photos/Кишлак/2023 - СХИК2/cover.jpg",
+          "kind": "album",
           "tracks": [
             {
               "id": "kishlak-2023-2023-shik2-1",
@@ -1909,6 +1935,7 @@
           "title": "Громко",
           "year": 2024,
           "cover": "Photos/Кишлак/2024 - Громко/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2024-2024-gromko-1",
@@ -1928,6 +1955,7 @@
           "title": "Отмена",
           "year": 2024,
           "cover": "Photos/Кишлак/2024 - Отмена/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2024-2024-otmena-1",
@@ -1947,6 +1975,7 @@
           "title": "Пацанский эмо рэп 2",
           "year": 2024,
           "cover": "Photos/Кишлак/2024 - Пацанский эмо рэп 2/cover.jpg",
+          "kind": "album",
           "tracks": [
             {
               "id": "kishlak-2024-2024-pacanskiy-emo-rep-2-1",
@@ -2065,6 +2094,7 @@
           "title": "Стиральная машина",
           "year": 2024,
           "cover": "Photos/Кишлак/2024 - Стиральная машина/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2024-2024-stiralnaya-mashina-1",
@@ -2084,6 +2114,7 @@
           "title": "STIGMATA",
           "year": 2024,
           "cover": "Photos/Кишлак/2024 - STIGMATA/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2024-2024-stigmata-1",
@@ -2103,6 +2134,7 @@
           "title": "02.06.2022",
           "year": 2025,
           "cover": "Photos/Кишлак/2025 - 02.06.2022/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2025-2025-02-06-2022-1",
@@ -2133,6 +2165,7 @@
           "title": "Заколдовала",
           "year": 2025,
           "cover": "Photos/Кишлак/2025 - Заколдовала/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2025-2025-zakoldovala-1",
@@ -2152,6 +2185,7 @@
           "title": "Звезды не плачут!",
           "year": 2025,
           "cover": "Photos/Кишлак/2025 - Звезды не плачут!/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2025-2025-zvezdy-ne-plachut-1",
@@ -2171,6 +2205,7 @@
           "title": "Каждой Клеткой",
           "year": 2025,
           "cover": "Photos/Кишлак/2025 - Каждой Клеткой/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2025-2025-kazhdoy-kletkoy-1",
@@ -2190,6 +2225,7 @@
           "title": "На баре",
           "year": 2025,
           "cover": "Photos/Кишлак/2025 - На баре/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2025-2025-na-bare-1",
@@ -2209,6 +2245,7 @@
           "title": "Существо",
           "year": 2025,
           "cover": "Photos/Кишлак/2025 - Существо/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2025-2025-suschestvo-1",
@@ -2228,6 +2265,7 @@
           "title": "POPSA 2025",
           "year": 2025,
           "cover": "Photos/Кишлак/2025 - POPSA 2025/cover.jpg",
+          "kind": "album",
           "tracks": [
             {
               "id": "kishlak-2025-2025-popsa-2025-1",
@@ -2343,6 +2381,7 @@
           "title": "ВДПС",
           "year": 2026,
           "cover": "Photos/Кишлак/2026 - ВДПС/cover.jpg",
+          "kind": "album",
           "tracks": [
             {
               "id": "kishlak-2026-2026-vdps-1",
@@ -2450,6 +2489,7 @@
           "title": "Вы все отбросы (feat. airtkzw & Кишлак)",
           "year": 2026,
           "cover": "Photos/Кишлак/2026 - Вы все отбросы (feat. airtkzw & Кишлак)/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2026-2026-vy-vse-otbrosy-feat-airtkzw-kishlak-1",
@@ -2469,6 +2509,7 @@
           "title": "Когда я умер",
           "year": 2026,
           "cover": "Photos/Кишлак/2026 - Когда я умер/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2026-2026-kogda-ya-umer-1",
@@ -2488,6 +2529,7 @@
           "title": "Поцелуями",
           "year": 2026,
           "cover": "Photos/Кишлак/2026 - Поцелуями/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "kishlak-2026-2026-poceluyami-1",
@@ -2515,6 +2557,7 @@
           "title": "Мне пох#й на писък",
           "year": 2022,
           "cover": "Photos/писък/2022 - Мне пох#й на писък/cover.jpg",
+          "kind": "ep",
           "tracks": [
             {
               "id": "pisk-2022-2022-mne-poh-y-na-pisk-1",
@@ -2571,6 +2614,7 @@
           "title": "Мужчина или женщина-",
           "year": 2025,
           "cover": "Photos/писък/2025 - Мужчина или женщина-/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "pisk-2025-2025-muzhchina-ili-zhenschina-1",
@@ -2589,6 +2633,7 @@
           "title": "Надоело",
           "year": 2025,
           "cover": "Photos/писък/2025 - Надоело/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "pisk-2025-2025-nadoelo-1",
@@ -2606,6 +2651,7 @@
           "title": "Дала",
           "year": 2026,
           "cover": "Photos/писък/2026 - Дала/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "pisk-2026-2026-dala-1",
@@ -2623,6 +2669,7 @@
           "title": "Моды (Hardtekk)",
           "year": 2026,
           "cover": "Photos/писък/2026 - Моды (Hardtekk)/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "pisk-2026-2026-mody-hardtekk-2",
@@ -2649,6 +2696,7 @@
           "title": "Нули",
           "year": 2026,
           "cover": "Photos/писък/2026 - Нули/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "pisk-2026-2026-nuli-1",
@@ -2667,6 +2715,7 @@
           "title": "я хочу у-иться",
           "year": 2026,
           "cover": "Photos/писък/2026 - я хочу у-иться/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "pisk-2026-2026-ya-hochu-u-itsya-1",
@@ -2684,6 +2733,7 @@
           "title": "xD",
           "year": 2026,
           "cover": "Photos/писък/2026 - xD/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "pisk-2026-2026-xd-1",
@@ -2706,9 +2756,10 @@
       "albums": [],
       "singles": [
         {
-          "id": "singly",
-          "title": "Синглы",
+          "id": "rusaloche-urochische-singly-1",
+          "title": "Всё забрал (Took everything)",
           "cover": "Photos/Русалочье Урочище/Синглы/cover.jpg",
+          "kind": "single",
           "tracks": [
             {
               "id": "rusaloche-urochische-singly-1",
@@ -2719,7 +2770,15 @@
               "duration": 223,
               "size": 9235461,
               "hash": "72e4b30f3a770911d4ce3d98e1f58e9baa209d0574d13bbd827d457974d459f3"
-            },
+            }
+          ]
+        },
+        {
+          "id": "rusaloche-urochische-singly-2",
+          "title": "Североморск идёт нахуй (Fuck you Severomorsk)",
+          "cover": "Photos/Русалочье Урочище/Синглы/cover.jpg",
+          "kind": "single",
+          "tracks": [
             {
               "id": "rusaloche-urochische-singly-2",
               "title": "Североморск идёт нахуй (Fuck you Severomorsk)",
@@ -2730,7 +2789,15 @@
               "duration": 93.4,
               "size": 4231721,
               "hash": "ba0d208f4e28ce5923886c105c4aad267f9fed76adb861bd2a43d6ada3b422c5"
-            },
+            }
+          ]
+        },
+        {
+          "id": "rusaloche-urochische-singly-3",
+          "title": "Мультики",
+          "cover": "Photos/Русалочье Урочище/Синглы/cover.jpg",
+          "kind": "single",
+          "tracks": [
             {
               "id": "rusaloche-urochische-singly-3",
               "title": "Мультики",
@@ -2739,7 +2806,15 @@
               "duration": 139.1,
               "size": 5987973,
               "hash": "41dc3efeadfa82f077c75094b86667d8d6d3050c5ed7372b9264b9a85d58f480"
-            },
+            }
+          ]
+        },
+        {
+          "id": "rusaloche-urochische-singly-4",
+          "title": "Зажечь кровать",
+          "cover": "Photos/Русалочье Урочище/Синглы/cover.jpg",
+          "kind": "single",
+          "tracks": [
             {
               "id": "rusaloche-urochische-singly-4",
               "title": "Зажечь кровать",
@@ -2750,7 +2825,15 @@
               "duration": 249.3,
               "size": 10317243,
               "hash": "f091509e09160280756d44e30f8021b00e6f44f6e1d5bd38fb17a1d5759cdb97"
-            },
+            }
+          ]
+        },
+        {
+          "id": "rusaloche-urochische-singly-5",
+          "title": "Мне не нужна эта новая жизнь",
+          "cover": "Photos/Русалочье Урочище/Синглы/cover.jpg",
+          "kind": "single",
+          "tracks": [
             {
               "id": "rusaloche-urochische-singly-5",
               "title": "Мне не нужна эта новая жизнь",
@@ -2776,6 +2859,7 @@
           "title": "Страдание последней зимы (The suffering of the last winter)",
           "year": 2014,
           "cover": "Photos/BFTV/2014 - Страдание последней зимы (The suffering of the last winter)/cover.jpg",
+          "kind": "ep",
           "tracks": [
             {
               "id": "bftv-2014-2014-stradanie-posledney-zimy-the-suffering-of-the-last-winter-1",
@@ -2823,6 +2907,7 @@
           "id": "2014-2014-acoustic-two",
           "title": "Acoustic two",
           "year": 2014,
+          "kind": "single",
           "tracks": [
             {
               "id": "bftv-2014-2014-acoustic-two-1",
@@ -2841,6 +2926,7 @@
           "title": "Bisexual from the village",
           "year": 2014,
           "cover": "Photos/BFTV/2014 - Bisexual from the village/cover.jpg",
+          "kind": "ep",
           "tracks": [
             {
               "id": "bftv-2014-2014-bisexual-from-the-village-1",
@@ -2887,8 +2973,9 @@
       ],
       "singles": [
         {
-          "id": "singly",
-          "title": "Синглы",
+          "id": "bftv-singly-1",
+          "title": "Отражение (Cover) (Reflection)",
+          "kind": "single",
           "tracks": [
             {
               "id": "bftv-singly-1",
@@ -2899,7 +2986,14 @@
               "duration": 162.9,
               "size": 6832457,
               "hash": "327f54cdde2347e36ed33ffe9e43517f31ae85acae138519b6684e6a9ee10e12"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-2",
+          "title": "Под твоим окном (Under your window)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-2",
               "title": "Под твоим окном (Under your window)",
@@ -2909,7 +3003,14 @@
               "duration": 178.7,
               "size": 7675802,
               "hash": "a523eb10010926ac3c422da12e980923507eb0e5ca0a647bcf417b1424d9b0fd"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-3",
+          "title": "Cover",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-3",
               "title": "Cover",
@@ -2919,7 +3020,14 @@
               "duration": 192.3,
               "size": 7861269,
               "hash": "b5365097e969b5743d91b9ba7d7b6d674f362d6e452fdee48f9f8a20d104f24c"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-4",
+          "title": "Аниме еблан (Anime asshole)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-4",
               "title": "Аниме еблан (Anime asshole)",
@@ -2930,7 +3038,14 @@
               "duration": 47,
               "size": 1914397,
               "hash": "b1489129d223128742f106d48156a8534c03d48459acdcadffeb88c01f20800c"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-5",
+          "title": "Мы сорвали и выбросили все цветы (We picked and threw away all the flowers)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-5",
               "title": "Мы сорвали и выбросили все цветы (We picked and threw away all the flowers)",
@@ -2940,7 +3055,14 @@
               "duration": 136.8,
               "size": 6151054,
               "hash": "336ea46926752c70b50319af35194b3d96c448980d2a277607cd7a4400eb3818"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-6",
+          "title": "Немного о себе (ALAY)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-6",
               "title": "Немного о себе (ALAY)",
@@ -2950,7 +3072,14 @@
               "duration": 71.9,
               "size": 2909149,
               "hash": "6e7fd5c2528013d633356f1ae3c6afd57955228eedbf17674b780a4561e0d868"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-7",
+          "title": "Я бы дарил тебе (IWGY)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-7",
               "title": "Я бы дарил тебе (IWGY)",
@@ -2960,7 +3089,14 @@
               "duration": 81.6,
               "size": 3847244,
               "hash": "b7c9e9cfb9379d54f147a50c6bd6c06159c79814e9af0ee53fbb3072071a8401"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-8",
+          "title": "Быдло люд (Cattle People)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-8",
               "title": "Быдло люд (Cattle People)",
@@ -2970,7 +3106,14 @@
               "duration": 105.8,
               "size": 4264366,
               "hash": "3201bfa830c018e61bcc9cc9e8c28666d774cae21d590438c47c6a4e91684208"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-9",
+          "title": "Мой милый эмо-бой (My sweet emo boy)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-9",
               "title": "Мой милый эмо-бой (My sweet emo boy)",
@@ -2980,7 +3123,14 @@
               "duration": 221.3,
               "size": 9039715,
               "hash": "a5beefb553f5b39aba375ebfcce44f122a8ab7ff35080cca01906c0b9fa8ee99"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-10",
+          "title": "Все мои песни про хуй",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-10",
               "title": "Все мои песни про хуй",
@@ -2990,7 +3140,14 @@
               "duration": 98,
               "size": 3950861,
               "hash": "06267188dfc2224515c18f1185ef55ee5549573a31d6f705b748cfffc9e936b8"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-11",
+          "title": "Нами (Us)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-11",
               "title": "Нами (Us)",
@@ -3000,7 +3157,14 @@
               "duration": 245.1,
               "size": 10185497,
               "hash": "deb8af1b3dfabb10117001e1e4936d66f2290511c446b22290b63984b9c20868"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-12",
+          "title": "Лесбиянка (Lesbian)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-12",
               "title": "Лесбиянка (Lesbian)",
@@ -3010,7 +3174,14 @@
               "duration": 221.2,
               "size": 9044108,
               "hash": "9e796bc5ac4fb6392627785fbeb91c572e7c4f8ceee38d8db523a425c2bb4975"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-13",
+          "title": "Армия (Army)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-13",
               "title": "Армия (Army)",
@@ -3020,7 +3191,14 @@
               "duration": 82.1,
               "size": 3796548,
               "hash": "813fe7090f9101d55b9a65ac54ba920642183afcd33166cb3892b7d245477198"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-14",
+          "title": "Беспомощность (Helplessness)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-14",
               "title": "Беспомощность (Helplessness)",
@@ -3030,7 +3208,14 @@
               "duration": 129.6,
               "size": 5216284,
               "hash": "a708c33f2bf452312115d3abb4f61e24862559f1824295f98eebf5020fd59729"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-16",
+          "title": "Генитальный герпес (Genital Herpes)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-16",
               "title": "Генитальный герпес (Genital Herpes)",
@@ -3040,7 +3225,14 @@
               "duration": 153.1,
               "size": 3308342,
               "hash": "3050f431a857e9ccea41d31bb878cfef8bb4c4e97a9206317a1b0dd241723b15"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-17",
+          "title": "Город мёртвых идей (TCODI)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-17",
               "title": "Город мёртвых идей (TCODI)",
@@ -3050,7 +3242,14 @@
               "duration": 121.8,
               "size": 4926057,
               "hash": "1dc4060173d764a8ba75f14fffc907fff61f75212e8c0ba9eb64a98623100375"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-18",
+          "title": "Дура (Fool)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-18",
               "title": "Дура (Fool)",
@@ -3060,7 +3259,14 @@
               "duration": 184.3,
               "size": 7404469,
               "hash": "d4e6613841d801f9f14ca0effdebef1587bddd377d683d5d3b062a280eff9f55"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-19",
+          "title": "Дура (Fool) (Alternative version)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-19",
               "title": "Дура (Fool) (Alternative version)",
@@ -3070,7 +3276,14 @@
               "duration": 219.2,
               "size": 9145681,
               "hash": "fa1115776a6e01089e128d1c20a20269cb2a7ead0e4972316db0505f1e2e829a"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-20",
+          "title": "Лох (панковская) (Sucker pankovskaya)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-20",
               "title": "Лох (панковская) (Sucker pankovskaya)",
@@ -3080,7 +3293,14 @@
               "duration": 90.7,
               "size": 3998926,
               "hash": "66499b9e57e32cf4c109edc5fe565fd6073b339cdd051662706afe20c2b52f6e"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-21",
+          "title": "Мужская любовь (Male Love)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-21",
               "title": "Мужская любовь (Male Love)",
@@ -3090,7 +3310,14 @@
               "duration": 148.2,
               "size": 6399696,
               "hash": "f12000da418df943554761a52764b4afec13161c9987a06aca6e932c4cbf7f6a"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-22",
+          "title": "Настоящие чувства (Real Feelings) (Cover)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-22",
               "title": "Настоящие чувства (Real Feelings) (Cover)",
@@ -3100,7 +3327,14 @@
               "duration": 99.1,
               "size": 4331662,
               "hash": "eb18a8d90184e7fcfcf263434270f96e9fd2e86df47ac968d05b48f1e9a7c721"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-23",
+          "title": "Не стихи (Not poetry)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-23",
               "title": "Не стихи (Not poetry)",
@@ -3110,7 +3344,14 @@
               "duration": 145,
               "size": 5831680,
               "hash": "2b1935f3eda133d60920a39f9649bcb636a36566a8757734dba052d202b844af"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-24",
+          "title": "Песня про батю (Song about dad)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-24",
               "title": "Песня про батю (Song about dad)",
@@ -3120,7 +3361,14 @@
               "duration": 78.3,
               "size": 3590693,
               "hash": "9d6c320af0ec5a71c5c51d0ff840f7ec9ba095d671056f74083328f2d218c49b"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-25",
+          "title": "Я ушёл гулять что это значит- (IWFWWDTM-)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-25",
               "title": "Я ушёл гулять что это значит- (IWFWWDTM-)",
@@ -3130,7 +3378,14 @@
               "duration": 128.8,
               "size": 5378219,
               "hash": "cb49f1db0a63a42415367d640ac5d880a64a50663476d9719b1bacfe0bbe26a4"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-26",
+          "title": "Мой дед - ДНР, а я анархист (MGIDPRAIA)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-26",
               "title": "Мой дед - ДНР, а я анархист (MGIDPRAIA)",
@@ -3140,7 +3395,14 @@
               "duration": 121.1,
               "size": 5352739,
               "hash": "5aea356aae155aa435987e574258ef716c237cc8dc7e90b05d7c47c18c1e7049"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-27",
+          "title": "быдлотёлкиизшараги (RCFC)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-27",
               "title": "быдлотёлкиизшараги (RCFC)",
@@ -3150,7 +3412,14 @@
               "duration": 168.7,
               "size": 6780519,
               "hash": "a787e9aa37edeb6f8ab93bbdba0e3858f8d8f6d7f75d5a608dceb21f789666c7"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-28",
+          "title": "Ради тебя (For You)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-28",
               "title": "Ради тебя (For You)",
@@ -3160,7 +3429,14 @@
               "duration": 126.5,
               "size": 5417669,
               "hash": "8934c3df06c7dc0fd8230667f8994a00c8bf7f62111cebd75e80bd61817fce1f"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-29",
+          "title": "Я НЕНАВИЖУ СЕБЯ СУКА Я ХОЧУ УМЕРЕТЬ ПАДЛА (YNSSYHUP)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-29",
               "title": "Я НЕНАВИЖУ СЕБЯ СУКА Я ХОЧУ УМЕРЕТЬ ПАДЛА (YNSSYHUP)",
@@ -3170,7 +3446,14 @@
               "duration": 83.4,
               "size": 3368991,
               "hash": "084e36797f1eb50588528bd2e87236248cfe0c5276d3ad1b59cd72b97c132286"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-30",
+          "title": "Мне давно уже насрать (MDUN)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-30",
               "title": "Мне давно уже насрать (MDUN)",
@@ -3180,7 +3463,14 @@
               "duration": 62.8,
               "size": 2546614,
               "hash": "53730d81c8dcb8612d1a12be2050f60cd2e0844ae9b4df24ba99fe3aedc2ae9f"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-31",
+          "title": "Вконтакте (Vkontakte)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-31",
               "title": "Вконтакте (Vkontakte)",
@@ -3190,7 +3480,14 @@
               "duration": 60.4,
               "size": 2451466,
               "hash": "d0e48fe411c68265a64e88daa61f68899086812a00f2a090b29554192e1862f3"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-32",
+          "title": "Плохие люди (Bad People)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-32",
               "title": "Плохие люди (Bad People)",
@@ -3200,7 +3497,14 @@
               "duration": 225.6,
               "size": 9852253,
               "hash": "5dee33dd5a55726244574dde45862de6fd309a9e69ae7f4fd67bcd5fbf7e82ed"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-33",
+          "title": "Пробивая нервные окончания своей жалости (PNOSZ)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-33",
               "title": "Пробивая нервные окончания своей жалости (PNOSZ)",
@@ -3210,7 +3514,14 @@
               "duration": 140.8,
               "size": 5702776,
               "hash": "17c81ea3a9612f324e86274f507ee497edb16ea52f0cbc5e3863d92ab435ac1b"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-34",
+          "title": "Мир двоих не понять миллионам (The World of Two Can't Be Understood By Millions)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-34",
               "title": "Мир двоих не понять миллионам (The World of Two Can't Be Understood By Millions)",
@@ -3220,7 +3531,14 @@
               "duration": 219,
               "size": 9160366,
               "hash": "f02173c59d718731d9e76f0ca752fdb085d4423bc0ecf315a4567351b92082c0"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-35",
+          "title": "Эмо из 2011 (Emo From 2011)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-35",
               "title": "Эмо из 2011 (Emo From 2011)",
@@ -3230,7 +3548,14 @@
               "duration": 116,
               "size": 4672928,
               "hash": "3f762bebb0594b62910f7c85b8b646bb19bbb18a4ddccd1a5a7b460273bd9e03"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-36",
+          "title": "Быдло (Чёрная Дыра) (Rednecks)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-36",
               "title": "Быдло (Чёрная Дыра) (Rednecks)",
@@ -3240,7 +3565,14 @@
               "duration": 113.3,
               "size": 5088220,
               "hash": "96c05f40ebfb1d0265d742e28dbf6cb903b57a8a25b691462528fe3f529eb3c8"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-37",
+          "title": "История несчастной любви (SOUL)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-37",
               "title": "История несчастной любви (SOUL)",
@@ -3250,7 +3582,14 @@
               "duration": 135.1,
               "size": 5712931,
               "hash": "b37ae733f4e826818810d9be66c7ad319c48f7571dee00184d6de8eca106b0ad"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-38",
+          "title": "Не отпускай (Don't Let Go)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-38",
               "title": "Не отпускай (Don't Let Go)",
@@ -3260,7 +3599,14 @@
               "duration": 137.6,
               "size": 5938479,
               "hash": "36a7f18498f3405ff6690d707297ee3ccfe76cdc6385d1ce3647959983337a4b"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-39",
+          "title": "Во имя Иисуса Христа (In the name of Jesus Christ)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-39",
               "title": "Во имя Иисуса Христа (In the name of Jesus Christ)",
@@ -3270,7 +3616,14 @@
               "duration": 25.3,
               "size": 1427440,
               "hash": "b70183ed9d52da9c37727f528e7463a04f362a8c77b34825bb220566930c75af"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-40",
+          "title": "Девушка моей мечты (GOMD)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-40",
               "title": "Девушка моей мечты (GOMD)",
@@ -3280,7 +3633,14 @@
               "duration": 144.7,
               "size": 5985471,
               "hash": "13127cbd6247582c8743a6e774c7140ca042102b9b0ba630882190c65d488acd"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-41",
+          "title": "Знаешь кто мой лучший друг- (DYKWMBFI-)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-41",
               "title": "Знаешь кто мой лучший друг- (DYKWMBFI-)",
@@ -3290,7 +3650,14 @@
               "duration": 110,
               "size": 4433712,
               "hash": "ac407a6a2bc7035c0adff4da58b200618b83fc2880ac2ae9bedfb498070a971b"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-42",
+          "title": "Субкультура (Subculture)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-42",
               "title": "Субкультура (Subculture)",
@@ -3300,7 +3667,14 @@
               "duration": 119.6,
               "size": 5106431,
               "hash": "95bf8106c35b10d29e0c0cafc37c26aea2c43dc17647e7b799f1d35652333a30"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-43",
+          "title": "Я гей (I'm gay)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-43",
               "title": "Я гей (I'm gay)",
@@ -3310,7 +3684,14 @@
               "duration": 86.8,
               "size": 3504700,
               "hash": "e09aa2b076c1024f133eb5f852a30be8df1dcda4ea8393798ebf91d33262bb45"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-44",
+          "title": "Мама, ты родила панка (MTRP)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-44",
               "title": "Мама, ты родила панка (MTRP)",
@@ -3320,7 +3701,14 @@
               "duration": 48,
               "size": 1952051,
               "hash": "c24180c270f1a9490d6142a9d14a3730165a799649259be23fdee5ebcbfa36ea"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-45",
+          "title": "Бродяга (Tramp)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-45",
               "title": "Бродяга (Tramp)",
@@ -3330,7 +3718,14 @@
               "duration": 108,
               "size": 4354220,
               "hash": "a852d97dc542d5148be179325fac727716461f90fa71934371aa8a54e01bff45"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-46",
+          "title": "Подарок (Present)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-46",
               "title": "Подарок (Present)",
@@ -3340,7 +3735,14 @@
               "duration": 124.7,
               "size": 5058120,
               "hash": "fd7f3d26723094707f1a8ca8fd07d21b117038f6fa1090edefd6e7f72663df04"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-48",
+          "title": "Под дезоморфином (Under Desomorphine)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-48",
               "title": "Под дезоморфином (Under Desomorphine)",
@@ -3351,7 +3753,14 @@
               "duration": 79.3,
               "size": 3206933,
               "hash": "f972567beec77dd7d4e950ac9ebff5df88a2f7787b5d80cb17860673d71ca69a"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-49",
+          "title": "Душевная импровизация (Soulful improvisation)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-49",
               "title": "Душевная импровизация (Soulful improvisation)",
@@ -3361,7 +3770,14 @@
               "duration": 124.5,
               "size": 5013612,
               "hash": "7df8d7b92f21bc0c381956a546f99ca18d6ff75e945e697c063a31c6bbaba6d8"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-50",
+          "title": "nista ( ništa )",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-50",
               "title": "nista ( ništa )",
@@ -3371,7 +3787,14 @@
               "duration": 150.8,
               "size": 6064705,
               "hash": "a3cfffebf3b747bfb9b3edcae6830f335414aa69526e2f2b4cfcecd22bd2d013"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-51",
+          "title": "ТНН (Сover ЛП)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-51",
               "title": "ТНН (Сover ЛП)",
@@ -3381,7 +3804,14 @@
               "duration": 68.9,
               "size": 3285669,
               "hash": "de0953af417f272732960d575f8dd8689b424aedec496761d53203320c3bbe68"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-52",
+          "title": "Душанбе (Dushanbe)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-52",
               "title": "Душанбе (Dushanbe)",
@@ -3391,7 +3821,14 @@
               "duration": 94,
               "size": 3791547,
               "hash": "05d6e97ac802462f4ec3fc4b839e4877e81d2f770d68e756e9ed4e80c1a34358"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-53",
+          "title": "51 регион (51 region)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-53",
               "title": "51 регион (51 region)",
@@ -3401,7 +3838,14 @@
               "duration": 142.3,
               "size": 6666693,
               "hash": "669878381c2c59b7c6462473b0eca29741ae2b86fa4cba1e38ca530b92eb6b69"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-54",
+          "title": "Подружка (girlfriend)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-54",
               "title": "Подружка (girlfriend)",
@@ -3411,7 +3855,14 @@
               "duration": 185.2,
               "size": 7448130,
               "hash": "96ce894b1643a66a88e181f5d3e501426c0bea76bf401e39f0cf0b15e79afef6"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-55",
+          "title": "-1",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-55",
               "title": "-1",
@@ -3421,7 +3872,14 @@
               "duration": 261.7,
               "size": 10540615,
               "hash": "e5edd5f4d60a88bf2d43f06200a246495d22658dbe009029ed2886c67cf05dc7"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-56",
+          "title": "Октябрь (October)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-56",
               "title": "Октябрь (October)",
@@ -3431,7 +3889,14 @@
               "duration": 236.1,
               "size": 9592466,
               "hash": "a2ae6e5b24e2511b03cfb0f08ea80e827cefacba231429f2ed5575ad287d7d0a"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-57",
+          "title": "не момот (ne momot)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-57",
               "title": "не момот (ne momot)",
@@ -3441,7 +3906,14 @@
               "duration": 87.1,
               "size": 3548921,
               "hash": "3dea5e9ea0dd14542a984217eeafe66ebde2cd0f3568566438555eccbf069447"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-58",
+          "title": "безымянная (no name)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-58",
               "title": "безымянная (no name)",
@@ -3451,7 +3923,14 @@
               "duration": 78.9,
               "size": 3597783,
               "hash": "37fa6cbeb35c8f6af5f09782e84d5d1f02088db0f5a1de03001f194d7835b576"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-59",
+          "title": "Плачет осень и я (auntumn crying and me)",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-59",
               "title": "Плачет осень и я (auntumn crying and me)",
@@ -3461,7 +3940,14 @@
               "duration": 165.7,
               "size": 6874472,
               "hash": "7f8f1865225682148933f9a5dd1febc840db6ef93003123c330551190b895cc9"
-            },
+            }
+          ]
+        },
+        {
+          "id": "bftv-singly-60",
+          "title": "No war",
+          "kind": "single",
+          "tracks": [
             {
               "id": "bftv-singly-60",
               "title": "No war",
